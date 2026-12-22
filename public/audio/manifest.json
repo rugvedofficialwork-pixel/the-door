@@ -1,0 +1,1189 @@
+{
+  "s1.open": [
+    "s1.open/0.mp3",
+    "s1.open/1.mp3"
+  ],
+  "s1.c1.in": [
+    "s1.c1.in/0.mp3"
+  ],
+  "s1.c1.hold": [
+    "s1.c1.hold/0.mp3"
+  ],
+  "s1.c1.out": [
+    "s1.c1.out/0.mp3"
+  ],
+  "s1.c1.rest": [
+    "s1.c1.rest/0.mp3"
+  ],
+  "s1.c2.in": [
+    "s1.c2.in/0.mp3",
+    "s1.c2.in/1.mp3"
+  ],
+  "s1.c2.hold": [
+    "s1.c2.hold/0.mp3"
+  ],
+  "s1.c2.out": [
+    "s1.c2.out/0.mp3"
+  ],
+  "s1.c2.rest": [
+    "s1.c2.rest/0.mp3"
+  ],
+  "s1.c3.in": [
+    "s1.c3.in/0.mp3"
+  ],
+  "s1.c3.hold": [
+    "s1.c3.hold/0.mp3"
+  ],
+  "s1.c3.out": [
+    "s1.c3.out/0.mp3"
+  ],
+  "s1.c3.rest": [
+    "s1.c3.rest/0.mp3"
+  ],
+  "s1.c4.in": [
+    "s1.c4.in/0.mp3"
+  ],
+  "s1.c4.hold": [
+    "s1.c4.hold/0.mp3"
+  ],
+  "s1.c4.out": [
+    "s1.c4.out/0.mp3"
+  ],
+  "s1.c4.rest": [
+    "s1.c4.rest/0.mp3"
+  ],
+  "s1.c5.in": [
+    "s1.c5.in/0.mp3"
+  ],
+  "s1.c5.hold": [
+    "s1.c5.hold/0.mp3"
+  ],
+  "s1.c5.out": [
+    "s1.c5.out/0.mp3"
+  ],
+  "s1.c6.one": [
+    "s1.c6.one/0.mp3",
+    "s1.c6.one/1.mp3"
+  ],
+  "s1.c6.good": [
+    "s1.c6.good/0.mp3"
+  ],
+  "s1.close": [
+    "s1.close/0.mp3",
+    "s1.close/1.mp3"
+  ],
+  "s3.d.kindness": [
+    "s3.d.kindness/0.mp3",
+    "s3.d.kindness/1.mp3"
+  ],
+  "s3.d.strength": [
+    "s3.d.strength/0.mp3",
+    "s3.d.strength/1.mp3"
+  ],
+  "s3.d.courage": [
+    "s3.d.courage/0.mp3",
+    "s3.d.courage/1.mp3"
+  ],
+  "s3.d.calm": [
+    "s3.d.calm/0.mp3",
+    "s3.d.calm/1.mp3"
+  ],
+  "s3.d.open": [
+    "s3.d.open/0.mp3"
+  ],
+  "s3.e.open": [
+    "s3.e.open/0.mp3"
+  ],
+  "s3.e.raise": [
+    "s3.e.raise/0.mp3",
+    "s3.e.raise/1.mp3"
+  ],
+  "s3.f.kindness": [
+    "s3.f.kindness/0.mp3",
+    "s3.f.kindness/1.mp3",
+    "s3.f.kindness/2.mp3",
+    "s3.f.kindness/3.mp3",
+    "s3.f.kindness/4.mp3"
+  ],
+  "s3.f.strength": [
+    "s3.f.strength/0.mp3",
+    "s3.f.strength/1.mp3",
+    "s3.f.strength/2.mp3",
+    "s3.f.strength/3.mp3"
+  ],
+  "s3.f.courage": [
+    "s3.f.courage/0.mp3",
+    "s3.f.courage/1.mp3",
+    "s3.f.courage/2.mp3",
+    "s3.f.courage/3.mp3",
+    "s3.f.courage/4.mp3"
+  ],
+  "s3.f.calm": [
+    "s3.f.calm/0.mp3",
+    "s3.f.calm/1.mp3",
+    "s3.f.calm/2.mp3",
+    "s3.f.calm/3.mp3"
+  ],
+  "s3.g.1": [
+    "s3.g.1/0.mp3"
+  ],
+  "s3.g.2.kindness": [
+    "s3.g.2.kindness/0.mp3",
+    "s3.g.2.kindness/1.mp3"
+  ],
+  "s3.g.2.strength": [
+    "s3.g.2.strength/0.mp3",
+    "s3.g.2.strength/1.mp3"
+  ],
+  "s3.g.2.courage": [
+    "s3.g.2.courage/0.mp3",
+    "s3.g.2.courage/1.mp3"
+  ],
+  "s3.g.2.calm": [
+    "s3.g.2.calm/0.mp3",
+    "s3.g.2.calm/1.mp3"
+  ],
+  "s3.g.3.kindness": [
+    "s3.g.3.kindness/0.mp3",
+    "s3.g.3.kindness/1.mp3"
+  ],
+  "s3.g.3.strength": [
+    "s3.g.3.strength/0.mp3"
+  ],
+  "s3.g.3.courage": [
+    "s3.g.3.courage/0.mp3",
+    "s3.g.3.courage/1.mp3"
+  ],
+  "s3.g.3.calm": [
+    "s3.g.3.calm/0.mp3",
+    "s3.g.3.calm/1.mp3"
+  ],
+  "s3.f2.a": [
+    "s3.f2.a/0.mp3",
+    "s3.f2.a/1.mp3"
+  ],
+  "s3.f2.word.kindness": [
+    "s3.f2.word.kindness/0.mp3"
+  ],
+  "s3.f2.word.strength": [
+    "s3.f2.word.strength/0.mp3"
+  ],
+  "s3.f2.word.courage": [
+    "s3.f2.word.courage/0.mp3"
+  ],
+  "s3.f2.word.calm": [
+    "s3.f2.word.calm/0.mp3"
+  ],
+  "s3.f2.b": [
+    "s3.f2.b/0.mp3",
+    "s3.f2.b/1.mp3",
+    "s3.f2.b/2.mp3",
+    "s3.f2.b/3.mp3",
+    "s3.f2.b/4.mp3"
+  ],
+  "s3.f2.hint1": [
+    "s3.f2.hint1/0.mp3",
+    "s3.f2.hint1/1.mp3"
+  ],
+  "s3.f2.timeout1": [
+    "s3.f2.timeout1/0.mp3",
+    "s3.f2.timeout1/1.mp3"
+  ],
+  "s3.f2.chest": [
+    "s3.f2.chest/0.mp3"
+  ],
+  "s3.f2.hint2": [
+    "s3.f2.hint2/0.mp3"
+  ],
+  "s3.f2.timeout2": [
+    "s3.f2.timeout2/0.mp3",
+    "s3.f2.timeout2/1.mp3"
+  ],
+  "s3.f2.letin": [
+    "s3.f2.letin/0.mp3",
+    "s3.f2.letin/1.mp3",
+    "s3.f2.letin/2.mp3"
+  ],
+  "s3.g.look": [
+    "s3.g.look/0.mp3"
+  ],
+  "s4.a": [
+    "s4.a/0.mp3",
+    "s4.a/1.mp3",
+    "s4.a/2.mp3"
+  ],
+  "s4.b": [
+    "s4.b/0.mp3",
+    "s4.b/1.mp3"
+  ],
+  "s4.c": [
+    "s4.c/0.mp3"
+  ],
+  "s4.e": [
+    "s4.e/0.mp3"
+  ],
+  "s4.d": [
+    "s4.d/0.mp3"
+  ],
+  "_voice": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "-24%",
+    "pitch": "-14Hz"
+  },
+  "pre.a": [
+    "pre.a/0.mp3",
+    "pre.a/1.mp3",
+    "pre.a/2.mp3"
+  ],
+  "pre.b": [
+    "pre.b/0.mp3",
+    "pre.b/1.mp3"
+  ],
+  "s2.m1.a": [
+    "s2.m1.a/0.mp3",
+    "s2.m1.a/1.mp3",
+    "s2.m1.a/2.mp3"
+  ],
+  "s2.m1.b": [
+    "s2.m1.b/0.mp3",
+    "s2.m1.b/1.mp3"
+  ],
+  "s2.m2.a": [
+    "s2.m2.a/0.mp3",
+    "s2.m2.a/1.mp3"
+  ],
+  "s2.m2.b": [
+    "s2.m2.b/0.mp3",
+    "s2.m2.b/1.mp3",
+    "s2.m2.b/2.mp3"
+  ],
+  "s2.m2.c": [
+    "s2.m2.c/0.mp3",
+    "s2.m2.c/1.mp3",
+    "s2.m2.c/2.mp3",
+    "s2.m2.c/3.mp3"
+  ],
+  "s2.m3.a": [
+    "s2.m3.a/0.mp3"
+  ],
+  "s2.m3.b": [
+    "s2.m3.b/0.mp3"
+  ],
+  "s2.m3.c": [
+    "s2.m3.c/0.mp3",
+    "s2.m3.c/1.mp3"
+  ],
+  "s2.m3.d": [
+    "s2.m3.d/0.mp3"
+  ],
+  "s2.m4.a": [
+    "s2.m4.a/0.mp3"
+  ],
+  "s2.m4.b": [
+    "s2.m4.b/0.mp3",
+    "s2.m4.b/1.mp3"
+  ],
+  "s2.m5.a": [
+    "s2.m5.a/0.mp3",
+    "s2.m5.a/1.mp3"
+  ],
+  "s2.m5.b": [
+    "s2.m5.b/0.mp3",
+    "s2.m5.b/1.mp3",
+    "s2.m5.b/2.mp3"
+  ],
+  "s2.m6.a": [
+    "s2.m6.a/0.mp3",
+    "s2.m6.a/1.mp3",
+    "s2.m6.a/2.mp3"
+  ],
+  "s2.m6.b": [
+    "s2.m6.b/0.mp3",
+    "s2.m6.b/1.mp3"
+  ],
+  "s3.a.1": [
+    "s3.a.1/0.mp3"
+  ],
+  "s3.a.2": [
+    "s3.a.2/0.mp3"
+  ],
+  "s3.a.3": [
+    "s3.a.3/0.mp3"
+  ],
+  "s3.b.1": [
+    "s3.b.1/0.mp3"
+  ],
+  "s3.b.2": [
+    "s3.b.2/0.mp3",
+    "s3.b.2/1.mp3",
+    "s3.b.2/2.mp3"
+  ],
+  "s3.b.3": [
+    "s3.b.3/0.mp3",
+    "s3.b.3/1.mp3"
+  ],
+  "s3.b.4": [
+    "s3.b.4/0.mp3"
+  ],
+  "s3.c.1a": [
+    "s3.c.1a/0.mp3"
+  ],
+  "s3.c.1b": [
+    "s3.c.1b/0.mp3"
+  ],
+  "s3.c.2": [
+    "s3.c.2/0.mp3",
+    "s3.c.2/1.mp3",
+    "s3.c.2/2.mp3",
+    "s3.c.2/3.mp3"
+  ],
+  "s3.c.3": [
+    "s3.c.3/0.mp3",
+    "s3.c.3/1.mp3"
+  ],
+  "s3.c.4a": [
+    "s3.c.4a/0.mp3"
+  ],
+  "s3.c.4b": [
+    "s3.c.4b/0.mp3",
+    "s3.c.4b/1.mp3"
+  ],
+  "s3.c.5": [
+    "s3.c.5/0.mp3"
+  ],
+  "s3.d.intro1": [
+    "s3.d.intro1/0.mp3"
+  ],
+  "s3.d.intro2": [
+    "s3.d.intro2/0.mp3",
+    "s3.d.intro2/1.mp3",
+    "s3.d.intro2/2.mp3",
+    "s3.d.intro2/3.mp3"
+  ],
+  "s1.open.head": [
+    "s1.open.head/0.mp3",
+    "s1.open.head/1.mp3",
+    "s1.open.head/2.mp3",
+    "s1.open.head/3.mp3"
+  ],
+  "s1.c1.in.head": [
+    "s1.c1.in.head/0.mp3"
+  ],
+  "s1.c1.out.head": [
+    "s1.c1.out.head/0.mp3"
+  ],
+  "s1.close.head": [
+    "s1.close.head/0.mp3"
+  ],
+  "s3.d.acceptance": [
+    "s3.d.acceptance/0.mp3",
+    "s3.d.acceptance/1.mp3"
+  ],
+  "s3.f.acceptance": [
+    "s3.f.acceptance/0.mp3",
+    "s3.f.acceptance/1.mp3",
+    "s3.f.acceptance/2.mp3",
+    "s3.f.acceptance/3.mp3",
+    "s3.f.acceptance/4.mp3",
+    "s3.f.acceptance/5.mp3",
+    "s3.f.acceptance/6.mp3",
+    "s3.f.acceptance/7.mp3",
+    "s3.f.acceptance/8.mp3",
+    "s3.f.acceptance/9.mp3",
+    "s3.f.acceptance/10.mp3",
+    "s3.f.acceptance/11.mp3"
+  ],
+  "s3.g.2.acceptance": [
+    "s3.g.2.acceptance/0.mp3",
+    "s3.g.2.acceptance/1.mp3"
+  ],
+  "s3.g.3.acceptance": [
+    "s3.g.3.acceptance/0.mp3",
+    "s3.g.3.acceptance/1.mp3"
+  ],
+  "s3.f2.word.acceptance": [
+    "s3.f2.word.acceptance/0.mp3"
+  ],
+  "s3.e.raise.acceptance": [
+    "s3.e.raise.acceptance/0.mp3",
+    "s3.e.raise.acceptance/1.mp3",
+    "s3.e.raise.acceptance/2.mp3"
+  ],
+  "s3.g.1.acceptance": [
+    "s3.g.1.acceptance/0.mp3"
+  ],
+  "br.cave.s2.a": [
+    "br.cave.s2.a/0.mp3",
+    "br.cave.s2.a/1.mp3",
+    "br.cave.s2.a/2.mp3"
+  ],
+  "br.cave.s2.b": [
+    "br.cave.s2.b/0.mp3",
+    "br.cave.s2.b/1.mp3",
+    "br.cave.s2.b/2.mp3"
+  ],
+  "br.cave.s2.c": [
+    "br.cave.s2.c/0.mp3"
+  ],
+  "br.cave.s2.d": [
+    "br.cave.s2.d/0.mp3"
+  ],
+  "br.cave.s2.e": [
+    "br.cave.s2.e/0.mp3",
+    "br.cave.s2.e/1.mp3",
+    "br.cave.s2.e/2.mp3"
+  ],
+  "br.cave.a.1": [
+    "br.cave.a.1/0.mp3",
+    "br.cave.a.1/1.mp3"
+  ],
+  "br.cave.a.2": [
+    "br.cave.a.2/0.mp3",
+    "br.cave.a.2/1.mp3",
+    "br.cave.a.2/2.mp3",
+    "br.cave.a.2/3.mp3",
+    "br.cave.a.2/4.mp3"
+  ],
+  "br.cave.a.3": [
+    "br.cave.a.3/0.mp3"
+  ],
+  "br.cave.echo1": [
+    "br.cave.echo1/0.mp3"
+  ],
+  "br.cave.b.1": [
+    "br.cave.b.1/0.mp3",
+    "br.cave.b.1/1.mp3",
+    "br.cave.b.1/2.mp3",
+    "br.cave.b.1/3.mp3",
+    "br.cave.b.1/4.mp3"
+  ],
+  "br.cave.b.2": [
+    "br.cave.b.2/0.mp3",
+    "br.cave.b.2/1.mp3",
+    "br.cave.b.2/2.mp3",
+    "br.cave.b.2/3.mp3"
+  ],
+  "br.cave.b.3": [
+    "br.cave.b.3/0.mp3"
+  ],
+  "br.cave.echo2": [
+    "br.cave.echo2/0.mp3"
+  ],
+  "br.cave.b.4": [
+    "br.cave.b.4/0.mp3"
+  ],
+  "br.cave.b.5": [
+    "br.cave.b.5/0.mp3",
+    "br.cave.b.5/1.mp3",
+    "br.cave.b.5/2.mp3"
+  ],
+  "br.cave.c.1": [
+    "br.cave.c.1/0.mp3"
+  ],
+  "br.cave.c.2": [
+    "br.cave.c.2/0.mp3"
+  ],
+  "br.cave.c.3": [
+    "br.cave.c.3/0.mp3",
+    "br.cave.c.3/1.mp3",
+    "br.cave.c.3/2.mp3"
+  ],
+  "br.cave.c.4": [
+    "br.cave.c.4/0.mp3",
+    "br.cave.c.4/1.mp3",
+    "br.cave.c.4/2.mp3",
+    "br.cave.c.4/3.mp3"
+  ],
+  "br.cave.c.5": [
+    "br.cave.c.5/0.mp3",
+    "br.cave.c.5/1.mp3",
+    "br.cave.c.5/2.mp3",
+    "br.cave.c.5/3.mp3",
+    "br.cave.c.5/4.mp3",
+    "br.cave.c.5/5.mp3"
+  ],
+  "br.cave.c.6": [
+    "br.cave.c.6/0.mp3",
+    "br.cave.c.6/1.mp3",
+    "br.cave.c.6/2.mp3",
+    "br.cave.c.6/3.mp3",
+    "br.cave.c.6/4.mp3"
+  ],
+  "br.cave.c.7": [
+    "br.cave.c.7/0.mp3"
+  ],
+  "br.cave.lead": [
+    "br.cave.lead/0.mp3",
+    "br.cave.lead/1.mp3",
+    "br.cave.lead/2.mp3"
+  ],
+  "br.cave.return": [
+    "br.cave.return/0.mp3",
+    "br.cave.return/1.mp3",
+    "br.cave.return/2.mp3"
+  ],
+  "br.port.s2.a": [
+    "br.port.s2.a/0.mp3",
+    "br.port.s2.a/1.mp3"
+  ],
+  "br.port.s2.b": [
+    "br.port.s2.b/0.mp3"
+  ],
+  "br.port.s2.c": [
+    "br.port.s2.c/0.mp3",
+    "br.port.s2.c/1.mp3",
+    "br.port.s2.c/2.mp3"
+  ],
+  "br.port.s2.d": [
+    "br.port.s2.d/0.mp3",
+    "br.port.s2.d/1.mp3",
+    "br.port.s2.d/2.mp3",
+    "br.port.s2.d/3.mp3"
+  ],
+  "br.port.a.1": [
+    "br.port.a.1/0.mp3",
+    "br.port.a.1/1.mp3"
+  ],
+  "br.port.a.2": [
+    "br.port.a.2/0.mp3",
+    "br.port.a.2/1.mp3",
+    "br.port.a.2/2.mp3"
+  ],
+  "br.port.a.3": [
+    "br.port.a.3/0.mp3",
+    "br.port.a.3/1.mp3"
+  ],
+  "br.port.a.4": [
+    "br.port.a.4/0.mp3"
+  ],
+  "br.port.a.5": [
+    "br.port.a.5/0.mp3"
+  ],
+  "br.port.a.6": [
+    "br.port.a.6/0.mp3",
+    "br.port.a.6/1.mp3"
+  ],
+  "br.port.b.1": [
+    "br.port.b.1/0.mp3",
+    "br.port.b.1/1.mp3",
+    "br.port.b.1/2.mp3",
+    "br.port.b.1/3.mp3"
+  ],
+  "br.port.b.2": [
+    "br.port.b.2/0.mp3",
+    "br.port.b.2/1.mp3",
+    "br.port.b.2/2.mp3"
+  ],
+  "br.port.b.3": [
+    "br.port.b.3/0.mp3",
+    "br.port.b.3/1.mp3",
+    "br.port.b.3/2.mp3",
+    "br.port.b.3/3.mp3"
+  ],
+  "br.port.b.4": [
+    "br.port.b.4/0.mp3",
+    "br.port.b.4/1.mp3",
+    "br.port.b.4/2.mp3",
+    "br.port.b.4/3.mp3"
+  ],
+  "br.port.c.1": [
+    "br.port.c.1/0.mp3",
+    "br.port.c.1/1.mp3",
+    "br.port.c.1/2.mp3"
+  ],
+  "br.port.c.2": [
+    "br.port.c.2/0.mp3",
+    "br.port.c.2/1.mp3",
+    "br.port.c.2/2.mp3"
+  ],
+  "br.port.c.3": [
+    "br.port.c.3/0.mp3",
+    "br.port.c.3/1.mp3",
+    "br.port.c.3/2.mp3"
+  ],
+  "br.port.c.4": [
+    "br.port.c.4/0.mp3",
+    "br.port.c.4/1.mp3",
+    "br.port.c.4/2.mp3"
+  ],
+  "br.port.c.5": [
+    "br.port.c.5/0.mp3",
+    "br.port.c.5/1.mp3"
+  ],
+  "br.port.lead": [
+    "br.port.lead/0.mp3"
+  ],
+  "br.port.return": [
+    "br.port.return/0.mp3",
+    "br.port.return/1.mp3"
+  ],
+  "br.end": [
+    "br.end/0.mp3",
+    "br.end/1.mp3"
+  ],
+  "br.cave.g.lantern": [
+    "br.cave.g.lantern/0.mp3"
+  ],
+  "br.cave.g.reach": [
+    "br.cave.g.reach/0.mp3"
+  ],
+  "br.cave.h.reach": [
+    "br.cave.h.reach/0.mp3"
+  ],
+  "br.cave.g.still": [
+    "br.cave.g.still/0.mp3",
+    "br.cave.g.still/1.mp3"
+  ],
+  "br.cave.g.turn": [
+    "br.cave.g.turn/0.mp3"
+  ],
+  "br.port.g.open": [
+    "br.port.g.open/0.mp3",
+    "br.port.g.open/1.mp3"
+  ],
+  "br.port.g.open2": [
+    "br.port.g.open2/0.mp3"
+  ],
+  "br.port.h.open": [
+    "br.port.h.open/0.mp3",
+    "br.port.h.open/1.mp3"
+  ],
+  "br.port.g.chest": [
+    "br.port.g.chest/0.mp3"
+  ],
+  "br.port.h.chest": [
+    "br.port.h.chest/0.mp3"
+  ],
+  "br.port.g.rise": [
+    "br.port.g.rise/0.mp3"
+  ],
+  "br.port.h.rise": [
+    "br.port.h.rise/0.mp3"
+  ],
+  "br.port.g.sweep": [
+    "br.port.g.sweep/0.mp3"
+  ],
+  "br.port.h.sweep": [
+    "br.port.h.sweep/0.mp3"
+  ],
+  "br.port.h.slow": [
+    "br.port.h.slow/0.mp3",
+    "br.port.h.slow/1.mp3"
+  ],
+  "br.port.g.palms": [
+    "br.port.g.palms/0.mp3",
+    "br.port.g.palms/1.mp3"
+  ],
+  "br.port.exit.1": [
+    "br.port.exit.1/0.mp3",
+    "br.port.exit.1/1.mp3"
+  ],
+  "br.port.exit.2": [
+    "br.port.exit.2/0.mp3",
+    "br.port.exit.2/1.mp3"
+  ],
+  "br.port.exit.3": [
+    "br.port.exit.3/0.mp3",
+    "br.port.exit.3/1.mp3",
+    "br.port.exit.3/2.mp3",
+    "br.port.exit.3/3.mp3",
+    "br.port.exit.3/4.mp3"
+  ],
+  "br.port.h.palms": [
+    "br.port.h.palms/0.mp3"
+  ],
+  "br.cave.live.1": [
+    "br.cave.live.1/0.mp3",
+    "br.cave.live.1/1.mp3",
+    "br.cave.live.1/2.mp3"
+  ],
+  "br.cave.live.2": [
+    "br.cave.live.2/0.mp3",
+    "br.cave.live.2/1.mp3"
+  ],
+  "br.cave.eyes.close1": [
+    "br.cave.eyes.close1/0.mp3",
+    "br.cave.eyes.close1/1.mp3"
+  ],
+  "br.cave.eyes.open1": [
+    "br.cave.eyes.open1/0.mp3"
+  ],
+  "br.cave.eyes.close2": [
+    "br.cave.eyes.close2/0.mp3",
+    "br.cave.eyes.close2/1.mp3"
+  ],
+  "br.port.eyes.close1": [
+    "br.port.eyes.close1/0.mp3",
+    "br.port.eyes.close1/1.mp3"
+  ],
+  "br.port.eyes.open1": [
+    "br.port.eyes.open1/0.mp3"
+  ],
+  "br.port.eyes.close2": [
+    "br.port.eyes.close2/0.mp3"
+  ],
+  "br.port.eyes.open2": [
+    "br.port.eyes.open2/0.mp3"
+  ],
+  "br.port.eyes.close3": [
+    "br.port.eyes.close3/0.mp3"
+  ],
+  "s3.a.eyes": [
+    "s3.a.eyes/0.mp3"
+  ],
+  "s3.a.g.open": [
+    "s3.a.g.open/0.mp3",
+    "s3.a.g.open/1.mp3"
+  ],
+  "s3.a.h.open": [
+    "s3.a.h.open/0.mp3",
+    "s3.a.h.open/1.mp3"
+  ],
+  "s3.a.eyes.close": [
+    "s3.a.eyes.close/0.mp3"
+  ],
+  "s3.a.cave.eyes": [
+    "s3.a.cave.eyes/0.mp3"
+  ],
+  "s3.d.intro1.cave": [
+    "s3.d.intro1.cave/0.mp3"
+  ],
+  "s3.d.open.cave": [
+    "s3.d.open.cave/0.mp3"
+  ],
+  "cave.ring.1": [
+    "cave.ring.1/0.mp3",
+    "cave.ring.1/1.mp3",
+    "cave.ring.1/2.mp3"
+  ],
+  "cave.ring.eyes": [
+    "cave.ring.eyes/0.mp3"
+  ],
+  "cave.ring.2": [
+    "cave.ring.2/0.mp3",
+    "cave.ring.2/1.mp3"
+  ],
+  "cave.ring.g.open": [
+    "cave.ring.g.open/0.mp3"
+  ],
+  "cave.ring.3": [
+    "cave.ring.3/0.mp3"
+  ],
+  "cave.ring.eyes.close": [
+    "cave.ring.eyes.close/0.mp3"
+  ],
+  "cave.lake.1": [
+    "cave.lake.1/0.mp3",
+    "cave.lake.1/1.mp3",
+    "cave.lake.1/2.mp3"
+  ],
+  "cave.lake.2": [
+    "cave.lake.2/0.mp3",
+    "cave.lake.2/1.mp3",
+    "cave.lake.2/2.mp3",
+    "cave.lake.2/3.mp3",
+    "cave.lake.2/4.mp3",
+    "cave.lake.2/5.mp3"
+  ],
+  "cave.lake.3": [
+    "cave.lake.3/0.mp3",
+    "cave.lake.3/1.mp3",
+    "cave.lake.3/2.mp3"
+  ],
+  "cave.lake.4": [
+    "cave.lake.4/0.mp3",
+    "cave.lake.4/1.mp3",
+    "cave.lake.4/2.mp3"
+  ],
+  "cave.lake.kindness": [
+    "cave.lake.kindness/0.mp3",
+    "cave.lake.kindness/1.mp3",
+    "cave.lake.kindness/2.mp3",
+    "cave.lake.kindness/3.mp3"
+  ],
+  "cave.lake.acceptance": [
+    "cave.lake.acceptance/0.mp3",
+    "cave.lake.acceptance/1.mp3",
+    "cave.lake.acceptance/2.mp3",
+    "cave.lake.acceptance/3.mp3"
+  ],
+  "cave.back.1": [
+    "cave.back.1/0.mp3"
+  ],
+  "cave.back.2": [
+    "cave.back.2/0.mp3",
+    "cave.back.2/1.mp3"
+  ],
+  "cave.back.5": [
+    "cave.back.5/0.mp3",
+    "cave.back.5/1.mp3"
+  ],
+  "cave.light.1": [
+    "cave.light.1/0.mp3"
+  ],
+  "cave.light.2": [
+    "cave.light.2/0.mp3",
+    "cave.light.2/1.mp3",
+    "cave.light.2/2.mp3"
+  ],
+  "lake.walk": [
+    "lake.walk/0.mp3",
+    "lake.walk/1.mp3",
+    "lake.walk/2.mp3"
+  ],
+  "lake.wet": [
+    "lake.wet/0.mp3",
+    "lake.wet/1.mp3",
+    "lake.wet/2.mp3"
+  ],
+  "lake.water": [
+    "lake.water/0.mp3",
+    "lake.water/1.mp3"
+  ],
+  "lake.snap": [
+    "lake.snap/0.mp3",
+    "lake.snap/1.mp3"
+  ],
+  "lake.snap.h": [
+    "lake.snap.h/0.mp3",
+    "lake.snap.h/1.mp3"
+  ],
+  "lake.flame": [
+    "lake.flame/0.mp3"
+  ],
+  "lake.see": [
+    "lake.see/0.mp3",
+    "lake.see/1.mp3",
+    "lake.see/2.mp3"
+  ],
+  "lake.look": [
+    "lake.look/0.mp3"
+  ],
+  "lake.drop": [
+    "lake.drop/0.mp3",
+    "lake.drop/1.mp3",
+    "lake.drop/2.mp3"
+  ],
+  "lake.all": [
+    "lake.all/0.mp3",
+    "lake.all/1.mp3",
+    "lake.all/2.mp3"
+  ],
+  "lake.thought": [
+    "lake.thought/0.mp3",
+    "lake.thought/1.mp3"
+  ],
+  "lake.you": [
+    "lake.you/0.mp3"
+  ],
+  "lake.choose.acceptance": [
+    "lake.choose.acceptance/0.mp3",
+    "lake.choose.acceptance/1.mp3",
+    "lake.choose.acceptance/2.mp3"
+  ],
+  "lake.choose.calm": [
+    "lake.choose.calm/0.mp3",
+    "lake.choose.calm/1.mp3",
+    "lake.choose.calm/2.mp3"
+  ],
+  "acc.drops": [
+    "acc.drops/0.mp3",
+    "acc.drops/1.mp3",
+    "acc.drops/2.mp3",
+    "acc.drops/3.mp3"
+  ],
+  "acc.yours": [
+    "acc.yours/0.mp3",
+    "acc.yours/1.mp3"
+  ],
+  "acc.water": [
+    "acc.water/0.mp3",
+    "acc.water/1.mp3",
+    "acc.water/2.mp3",
+    "acc.water/3.mp3",
+    "acc.water/4.mp3"
+  ],
+  "acc.peace": [
+    "acc.peace/0.mp3",
+    "acc.peace/1.mp3",
+    "acc.peace/2.mp3"
+  ],
+  "acc.blow": [
+    "acc.blow/0.mp3",
+    "acc.blow/1.mp3"
+  ],
+  "acc.dark": [
+    "acc.dark/0.mp3",
+    "acc.dark/1.mp3",
+    "acc.dark/2.mp3"
+  ],
+  "acc.glow": [
+    "acc.glow/0.mp3",
+    "acc.glow/1.mp3",
+    "acc.glow/2.mp3",
+    "acc.glow/3.mp3",
+    "acc.glow/4.mp3"
+  ],
+  "acc.glow2": [
+    "acc.glow2/0.mp3",
+    "acc.glow2/1.mp3"
+  ],
+  "acc.path": [
+    "acc.path/0.mp3",
+    "acc.path/1.mp3",
+    "acc.path/2.mp3"
+  ],
+  "acc.day": [
+    "acc.day/0.mp3",
+    "acc.day/1.mp3",
+    "acc.day/2.mp3"
+  ],
+  "acc.out": [
+    "acc.out/0.mp3",
+    "acc.out/1.mp3",
+    "acc.out/2.mp3"
+  ],
+  "calm.hand": [
+    "calm.hand/0.mp3",
+    "calm.hand/1.mp3"
+  ],
+  "calm.breathe": [
+    "calm.breathe/0.mp3",
+    "calm.breathe/1.mp3",
+    "calm.breathe/2.mp3",
+    "calm.breathe/3.mp3"
+  ],
+  "calm.in": [
+    "calm.in/0.mp3"
+  ],
+  "calm.out": [
+    "calm.out/0.mp3"
+  ],
+  "calm.settle": [
+    "calm.settle/0.mp3",
+    "calm.settle/1.mp3",
+    "calm.settle/2.mp3"
+  ],
+  "calm.spread": [
+    "calm.spread/0.mp3",
+    "calm.spread/1.mp3",
+    "calm.spread/2.mp3"
+  ],
+  "calm.feel": [
+    "calm.feel/0.mp3",
+    "calm.feel/1.mp3",
+    "calm.feel/2.mp3"
+  ],
+  "calm.always": [
+    "calm.always/0.mp3",
+    "calm.always/1.mp3"
+  ],
+  "calm.shows": [
+    "calm.shows/0.mp3",
+    "calm.shows/1.mp3"
+  ],
+  "calm.follow": [
+    "calm.follow/0.mp3",
+    "calm.follow/1.mp3",
+    "calm.follow/2.mp3"
+  ],
+  "calm.walk": [
+    "calm.walk/0.mp3",
+    "calm.walk/1.mp3",
+    "calm.walk/2.mp3"
+  ],
+  "calm.day": [
+    "calm.day/0.mp3",
+    "calm.day/1.mp3",
+    "calm.day/2.mp3",
+    "calm.day/3.mp3"
+  ],
+  "s4.cave.a": [
+    "s4.cave.a/0.mp3",
+    "s4.cave.a/1.mp3",
+    "s4.cave.a/2.mp3"
+  ],
+  "s4.cave.turn": [
+    "s4.cave.turn/0.mp3",
+    "s4.cave.turn/1.mp3",
+    "s4.cave.turn/2.mp3",
+    "s4.cave.turn/3.mp3"
+  ],
+  "fd.grass": [
+    "fd.grass/0.mp3",
+    "fd.grass/1.mp3",
+    "fd.grass/2.mp3"
+  ],
+  "fd.room": [
+    "fd.room/0.mp3",
+    "fd.room/1.mp3",
+    "fd.room/2.mp3"
+  ],
+  "fd.walkon": [
+    "fd.walkon/0.mp3",
+    "fd.walkon/1.mp3"
+  ],
+  "fd.rise": [
+    "fd.rise/0.mp3",
+    "fd.rise/1.mp3"
+  ],
+  "fd.narrows": [
+    "fd.narrows/0.mp3"
+  ],
+  "fd.hold": [
+    "fd.hold/0.mp3",
+    "fd.hold/1.mp3"
+  ],
+  "fd.h.hold": [
+    "fd.h.hold/0.mp3"
+  ],
+  "fd.climb": [
+    "fd.climb/0.mp3",
+    "fd.climb/1.mp3"
+  ],
+  "fd.level": [
+    "fd.level/0.mp3"
+  ],
+  "fd.top": [
+    "fd.top/0.mp3"
+  ],
+  "fd.setdown": [
+    "fd.setdown/0.mp3",
+    "fd.setdown/1.mp3",
+    "fd.setdown/2.mp3"
+  ],
+  "fd.far": [
+    "fd.far/0.mp3",
+    "fd.far/1.mp3"
+  ],
+  "fd.back": [
+    "fd.back/0.mp3",
+    "fd.back/1.mp3",
+    "fd.back/2.mp3"
+  ],
+  "fd.walked": [
+    "fd.walked/0.mp3",
+    "fd.walked/1.mp3"
+  ],
+  "fd.more": [
+    "fd.more/0.mp3",
+    "fd.more/1.mp3",
+    "fd.more/2.mp3"
+  ],
+  "fd.choose.courage": [
+    "fd.choose.courage/0.mp3",
+    "fd.choose.courage/1.mp3",
+    "fd.choose.courage/2.mp3"
+  ],
+  "fd.choose.kindness": [
+    "fd.choose.kindness/0.mp3",
+    "fd.choose.kindness/1.mp3"
+  ],
+  "fc.parts": [
+    "fc.parts/0.mp3",
+    "fc.parts/1.mp3"
+  ],
+  "fc.wider": [
+    "fc.wider/0.mp3",
+    "fc.wider/1.mp3"
+  ],
+  "fc.looks": [
+    "fc.looks/0.mp3"
+  ],
+  "fc.breathe": [
+    "fc.breathe/0.mp3",
+    "fc.breathe/1.mp3"
+  ],
+  "fc.behind": [
+    "fc.behind/0.mp3",
+    "fc.behind/1.mp3"
+  ],
+  "fc.gather": [
+    "fc.gather/0.mp3"
+  ],
+  "fc.carry": [
+    "fc.carry/0.mp3",
+    "fc.carry/1.mp3"
+  ],
+  "fc.pickup": [
+    "fc.pickup/0.mp3",
+    "fc.pickup/1.mp3"
+  ],
+  "fc.day": [
+    "fc.day/0.mp3",
+    "fc.day/1.mp3"
+  ],
+  "fk.look": [
+    "fk.look/0.mp3",
+    "fk.look/1.mp3"
+  ],
+  "fk.bloom": [
+    "fk.bloom/0.mp3",
+    "fk.bloom/1.mp3"
+  ],
+  "fk.dand": [
+    "fk.dand/0.mp3",
+    "fk.dand/1.mp3"
+  ],
+  "fk.blow": [
+    "fk.blow/0.mp3"
+  ],
+  "fk.seeds": [
+    "fk.seeds/0.mp3",
+    "fk.seeds/1.mp3"
+  ],
+  "fk.land": [
+    "fk.land/0.mp3",
+    "fk.land/1.mp3",
+    "fk.land/2.mp3"
+  ],
+  "fk.looks": [
+    "fk.looks/0.mp3"
+  ],
+  "fk.gather": [
+    "fk.gather/0.mp3"
+  ],
+  "fk.self": [
+    "fk.self/0.mp3"
+  ],
+  "fk.pickup": [
+    "fk.pickup/0.mp3",
+    "fk.pickup/1.mp3"
+  ],
+  "s4.field.a": [
+    "s4.field.a/0.mp3",
+    "s4.field.a/1.mp3",
+    "s4.field.a/2.mp3"
+  ],
+  "s4.field.courage": [
+    "s4.field.courage/0.mp3",
+    "s4.field.courage/1.mp3"
+  ],
+  "s4.field.kindness": [
+    "s4.field.kindness/0.mp3",
+    "s4.field.kindness/1.mp3"
+  ],
+  "kind.chest": [
+    "kind.chest/0.mp3"
+  ],
+  "kind.chest.h": [
+    "kind.chest.h/0.mp3"
+  ],
+  "kind.bloom": [
+    "kind.bloom/0.mp3",
+    "kind.bloom/1.mp3",
+    "kind.bloom/2.mp3"
+  ],
+  "kind.spread": [
+    "kind.spread/0.mp3",
+    "kind.spread/1.mp3"
+  ],
+  "kind.around": [
+    "kind.around/0.mp3",
+    "kind.around/1.mp3"
+  ],
+  "kind.looks": [
+    "kind.looks/0.mp3",
+    "kind.looks/1.mp3"
+  ]
+}

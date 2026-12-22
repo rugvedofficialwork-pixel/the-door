@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Door</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage">
+        <video id="video" playsinline muted></video>
+        <canvas id="canvas"></canvas>
+      </div>
+      <div id="start" class="mist">
+        <!-- (27 Nov) no menu bar or icon strip: it is a place to arrive at, not a website -->
+        <section class="lead">
+          <p class="title">The Door</p>
+          <h1>A quiet door to somewhere calmer</h1>
+          <p class="sub">About half an hour. You breathe, you listen, you choose one word to carry, and you step through.</p>
+          <div class="ctas">
+            <button id="begin" class="dark">Begin</button>
+          </div>
+          <p class="note">Headphones on, the camera on, somewhere you can sit undisturbed.</p>
+          <p id="status" class="note"></p>
+        </section>
+      </div>
+      <div id="picker" class="gone mist">
+        <section class="lead pick">
+          <h2>Choose one word to carry with you</h2>
+          <p class="note">It decides where the door leads: the open field, or the cave and its lake.</p>
+          <div id="words">
+            <button data-word="kindness">Kindness</button>
+            <button data-word="acceptance">Acceptance</button>
+            <button data-word="courage">Courage</button>
+            <button data-word="calm">Calm</button>
+          </div>
+          <!-- (27 Nov) for trying a part on its own: the parts as they are now, by route -->
+          <label id="startat" class="startfrom">Start from
+            <select id="startsel"><option value="1" selected>The beginning</option></select><!-- filled from src/jumps.ts -->
+          </label>
+          <p id="pickstatus" class="note"></p>
+        </section>
+      </div>
+      <div id="caption"></div>
+      <div id="hint"></div>
+      <!-- (26 Nov) the bar along the bottom, as in The Far Hill: back, pause, skip, and where you are -->
+      <div id="bar">
+        <button id="back" title="Back: start this part again (press twice: the part before)" aria-label="Back">&#x23EE;</button>
+        <button id="pause" title="Pause (space)" aria-label="Pause">&#x23F8;</button>
+        <button id="skip" class="gone" title="Skip to the next part">Skip</button>
+        <span id="where"></span>
+        <select id="jumpsel" title="Jump to any interaction" aria-label="Jump to"></select>
+        <button id="capsbtn" class="off" title="Words on screen" aria-label="Words on screen" aria-pressed="false">Aa</button>
+      </div>
+      <div id="endcard" class="gone mist">
+        <p class="endline">That&rsquo;s it for today.</p>
+        <div class="endbtns"><button id="again">Start again</button><button id="reportbtn">Session report</button></div>
+      </div>
+      <div id="debug" hidden></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

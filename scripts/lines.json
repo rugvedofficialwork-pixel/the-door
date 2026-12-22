@@ -1,0 +1,1967 @@
+[
+  {
+    "id": "s1.open",
+    "sentences": [
+      "Rest one hand out in front of you, palm up.",
+      "We’re going to breathe together, and your hand is going to breathe with you."
+    ]
+  },
+  {
+    "id": "s1.c1.in",
+    "sentences": [
+      "Breathe in — let your hand rise."
+    ]
+  },
+  {
+    "id": "s1.c1.hold",
+    "sentences": [
+      "hold it there."
+    ]
+  },
+  {
+    "id": "s1.c1.out",
+    "sentences": [
+      "Now let it go — hand comes back down."
+    ]
+  },
+  {
+    "id": "s1.c1.rest",
+    "sentences": [
+      "and rest."
+    ]
+  },
+  {
+    "id": "s1.c2.in",
+    "sentences": [
+      "Again.",
+      "In, and up."
+    ]
+  },
+  {
+    "id": "s1.c2.hold",
+    "sentences": [
+      "Hold."
+    ]
+  },
+  {
+    "id": "s1.c2.out",
+    "sentences": [
+      "Out, and down."
+    ]
+  },
+  {
+    "id": "s1.c2.rest",
+    "sentences": [
+      "Rest."
+    ]
+  },
+  {
+    "id": "s1.c3.in",
+    "sentences": [
+      "In."
+    ]
+  },
+  {
+    "id": "s1.c3.hold",
+    "sentences": [
+      "Hold."
+    ]
+  },
+  {
+    "id": "s1.c3.out",
+    "sentences": [
+      "Out."
+    ]
+  },
+  {
+    "id": "s1.c3.rest",
+    "sentences": [
+      "Rest."
+    ]
+  },
+  {
+    "id": "s1.c4.in",
+    "sentences": [
+      "In..."
+    ]
+  },
+  {
+    "id": "s1.c4.hold",
+    "sentences": [
+      "Hold..."
+    ]
+  },
+  {
+    "id": "s1.c4.out",
+    "sentences": [
+      "Out..."
+    ]
+  },
+  {
+    "id": "s1.c4.rest",
+    "sentences": [
+      "Rest."
+    ]
+  },
+  {
+    "id": "s1.c5.in",
+    "sentences": [
+      "In."
+    ]
+  },
+  {
+    "id": "s1.c5.hold",
+    "sentences": [
+      "Hold."
+    ]
+  },
+  {
+    "id": "s1.c5.out",
+    "sentences": [
+      "Out."
+    ]
+  },
+  {
+    "id": "s1.c6.one",
+    "sentences": [
+      "One more.",
+      "However it comes."
+    ]
+  },
+  {
+    "id": "s1.c6.good",
+    "sentences": [
+      "Good."
+    ]
+  },
+  {
+    "id": "s1.close",
+    "sentences": [
+      "Let your hand rest completely.",
+      "In a moment I’m going to ask you to close your eyes — you can do that now, whenever you’re ready."
+    ]
+  },
+  {
+    "id": "lake.walk",
+    "sentences": [
+      "Walk on, slowly.",
+      "You don’t need to see where you’re going.",
+      "The ground will tell you."
+    ]
+  },
+  {
+    "id": "lake.wet",
+    "sentences": [
+      "The ground is changing under your feet.",
+      "It’s colder.",
+      "Wetter."
+    ]
+  },
+  {
+    "id": "lake.water",
+    "sentences": [
+      "Water.",
+      "Cold, shallow water, around your feet."
+    ]
+  },
+  {
+    "id": "lake.snap",
+    "sentences": [
+      "Open your eyes.",
+      "Lift one hand in front of you, and snap your fingers."
+    ]
+  },
+  {
+    "id": "lake.snap.h",
+    "sentences": [
+      "Thumb and middle finger together, and snap.",
+      "Or just lift your hand, and the light will come."
+    ]
+  },
+  {
+    "id": "lake.flame",
+    "sentences": [
+      "A small flame lights up on the tip of your finger."
+    ]
+  },
+  {
+    "id": "lake.see",
+    "sentences": [
+      "In its light you see where you are.",
+      "A lake.",
+      "A vast, dark lake, under the cave, inside it, reaching further than the light can go."
+    ]
+  },
+  {
+    "id": "lake.look",
+    "sentences": [
+      "Look into the water."
+    ]
+  },
+  {
+    "id": "lake.drop",
+    "sentences": [
+      "A drop falls from somewhere above.",
+      "Rings spread out from it, wider and wider, and then they are gone.",
+      "The water is still again."
+    ]
+  },
+  {
+    "id": "lake.all",
+    "sentences": [
+      "No matter how dark it is down here, the water takes every drop.",
+      "It doesn’t choose which ones to hold.",
+      "It takes them all in, and it is still the lake."
+    ]
+  },
+  {
+    "id": "lake.thought",
+    "sentences": [
+      "That is a thought.",
+      "It falls, it spreads, and it settles."
+    ]
+  },
+  {
+    "id": "lake.you",
+    "sentences": [
+      "And you are the water."
+    ]
+  },
+  {
+    "id": "lake.choose.acceptance",
+    "sentences": [
+      "And right now, gently, you choose to accept the situation.",
+      "Not giving in.",
+      "Just letting what is here be here, as it is."
+    ]
+  },
+  {
+    "id": "lake.choose.calm",
+    "sentences": [
+      "And right now, gently, you choose to be calm.",
+      "Not because everything is settled.",
+      "Because you can let it settle."
+    ]
+  },
+  {
+    "id": "acc.drops",
+    "sentences": [
+      "Look at the water.",
+      "The drops are still falling.",
+      "Some are heavy.",
+      "Some keep landing in the same place."
+    ]
+  },
+  {
+    "id": "acc.yours",
+    "sentences": [
+      "These are your thoughts.",
+      "The heavy ones, and the ones that keep coming back to the same place."
+    ]
+  },
+  {
+    "id": "acc.water",
+    "sentences": [
+      "And you are not the drops.",
+      "You are the water that holds them.",
+      "You don’t have to stop them, or smooth the water over.",
+      "Let them fall.",
+      "The water holds every one of them."
+    ]
+  },
+  {
+    "id": "acc.peace",
+    "sentences": [
+      "You have seen what you came here to see.",
+      "Nothing in it needs solving.",
+      "You can be at peace with it."
+    ]
+  },
+  {
+    "id": "acc.blow",
+    "sentences": [
+      "Bring the flame close to your face.",
+      "When you’re ready, blow it out."
+    ]
+  },
+  {
+    "id": "acc.dark",
+    "sentences": [
+      "The dark again.",
+      "And this time you let it be dark.",
+      "You don’t reach for the light."
+    ]
+  },
+  {
+    "id": "acc.glow",
+    "sentences": [
+      "And then, without you doing anything, the cave begins to glow.",
+      "One small light, then another.",
+      "On the stone, under the water, along the roof.",
+      "They were always here.",
+      "They needed the dark to be seen."
+    ]
+  },
+  {
+    "id": "acc.glow2",
+    "sentences": [
+      "This is what letting the dark be can give you.",
+      "Not the light you brought with you, but the light that was already here."
+    ]
+  },
+  {
+    "id": "acc.path",
+    "sentences": [
+      "Look.",
+      "The lights are making a path, off to one side.",
+      "Turn towards it."
+    ]
+  },
+  {
+    "id": "acc.day",
+    "sentences": [
+      "Listen.",
+      "At the end of it, far off: the day.",
+      "Wind, and a bird somewhere."
+    ]
+  },
+  {
+    "id": "acc.out",
+    "sentences": [
+      "Follow the lights.",
+      "Let the cave fall behind you.",
+      "It will still be here, glowing in the dark, if you ever need to come back."
+    ]
+  },
+  {
+    "id": "calm.hand",
+    "sentences": [
+      "Put your hand into the water, in front of you.",
+      "Feel it moving against your palm, rippling, restless."
+    ]
+  },
+  {
+    "id": "calm.breathe",
+    "sentences": [
+      "Now breathe.",
+      "In, slowly.",
+      "And out, more slowly still.",
+      "Feel what the water does."
+    ]
+  },
+  {
+    "id": "calm.in",
+    "sentences": [
+      "In..."
+    ]
+  },
+  {
+    "id": "calm.out",
+    "sentences": [
+      "And out..."
+    ]
+  },
+  {
+    "id": "calm.settle",
+    "sentences": [
+      "A ripple of light goes out from your hand, across the whole lake.",
+      "And then it settles.",
+      "The surface goes quiet."
+    ]
+  },
+  {
+    "id": "calm.spread",
+    "sentences": [
+      "Your calm doesn’t stay with you.",
+      "It spreads, out from your hand, across the water, further than you can see.",
+      "The whole lake is quieter because you are."
+    ]
+  },
+  {
+    "id": "calm.feel",
+    "sentences": [
+      "And now that it is still, you can feel what the ripples were hiding.",
+      "Under the surface, against your palm, the water is moving.",
+      "Slowly, gently, all in one direction."
+    ]
+  },
+  {
+    "id": "calm.always",
+    "sentences": [
+      "It was moving the whole time.",
+      "You just couldn’t feel it while the surface was busy."
+    ]
+  },
+  {
+    "id": "calm.shows",
+    "sentences": [
+      "That is what calm shows you.",
+      "Not that nothing moves, but which way things are going, underneath the noise."
+    ]
+  },
+  {
+    "id": "calm.follow",
+    "sentences": [
+      "Let your hand follow it.",
+      "You don’t have to push.",
+      "Turn with it, that way."
+    ]
+  },
+  {
+    "id": "calm.walk",
+    "sentences": [
+      "Walk with the water.",
+      "Slowly.",
+      "It knows the way."
+    ]
+  },
+  {
+    "id": "calm.day",
+    "sentences": [
+      "Listen.",
+      "Ahead, where it goes, far off: the day.",
+      "Wind, and a bird somewhere.",
+      "Follow it out, and let the cave fall behind you."
+    ]
+  },
+  {
+    "id": "s4.cave.a",
+    "sentences": [
+      "Whatever you found down there, the thought that came back softer, the dark you stood in, the water that held it all, you don’t have to hold on to the feeling to keep it.",
+      "It’s already yours.",
+      "It doesn’t end when the session does."
+    ]
+  },
+  {
+    "id": "s4.cave.turn",
+    "sentences": [
+      "Turn around, and look back.",
+      "There is no cave behind you.",
+      "There never was.",
+      "It was always inside you: the dark, the echoes, the water, and the light."
+    ]
+  },
+  {
+    "id": "fd.grass",
+    "sentences": [
+      "Grass brushes against your legs.",
+      "The air smells of rain that hasn’t come yet.",
+      "Somewhere to your right, water runs over stones."
+    ]
+  },
+  {
+    "id": "fd.room",
+    "sentences": [
+      "Breathe it in.",
+      "There is room here.",
+      "More room than you have had in a long time."
+    ]
+  },
+  {
+    "id": "fd.walkon",
+    "sentences": [
+      "Walk on for a while.",
+      "Let the open ground carry you."
+    ]
+  },
+  {
+    "id": "fd.rise",
+    "sentences": [
+      "Far ahead, the land begins to rise.",
+      "A long hill, and a path that climbs it."
+    ]
+  },
+  {
+    "id": "fd.narrows",
+    "sentences": [
+      "As you come closer, the path narrows."
+    ]
+  },
+  {
+    "id": "fd.hold",
+    "sentences": [
+      "Bring your arms in front of you, as if you are holding it.",
+      "Feel how heavy it is."
+    ]
+  },
+  {
+    "id": "fd.h.hold",
+    "sentences": [
+      "Forearms forward, hands close together, as if you are carrying something."
+    ]
+  },
+  {
+    "id": "fd.climb",
+    "sentences": [
+      "The path climbs.",
+      "Step after step, up the hill."
+    ]
+  },
+  {
+    "id": "fd.level",
+    "sentences": [
+      "The ground levels out under your feet."
+    ]
+  },
+  {
+    "id": "fd.top",
+    "sentences": [
+      "You are at the top."
+    ]
+  },
+  {
+    "id": "fd.setdown",
+    "sentences": [
+      "Set the weight down beside you.",
+      "Just for now.",
+      "Feel how light your arms are."
+    ]
+  },
+  {
+    "id": "fd.far",
+    "sentences": [
+      "Look how far you can see.",
+      "The path runs on, over this hill and the next, and the next, all the way into the light."
+    ]
+  },
+  {
+    "id": "fd.back",
+    "sentences": [
+      "Now look back, down the way you came.",
+      "The path winds all the way down to where you started, small and far below.",
+      "You came all of that."
+    ]
+  },
+  {
+    "id": "fd.walked",
+    "sentences": [
+      "You walked up here.",
+      "With the weight in your arms and the wind against you, you walked all the way up here."
+    ]
+  },
+  {
+    "id": "fd.more",
+    "sentences": [
+      "And the path keeps going.",
+      "That is the good thing about a path.",
+      "There is always more of it."
+    ]
+  },
+  {
+    "id": "fd.choose.courage",
+    "sentences": [
+      "And right now, you choose courage.",
+      "Not because the way is easy.",
+      "Because there is more of it, and you want to see it."
+    ]
+  },
+  {
+    "id": "fd.choose.kindness",
+    "sentences": [
+      "And right now, despite all of it, you choose to be kind.",
+      "To yourself, for everything you are carrying, and everything you are doing."
+    ]
+  },
+  {
+    "id": "fc.parts",
+    "sentences": [
+      "The wind meets your hands, and parts around them.",
+      "The grass around you rises, and stands steady."
+    ]
+  },
+  {
+    "id": "fc.wider",
+    "sentences": [
+      "The wider you open your arms, the further it goes.",
+      "A path of light runs out ahead of you, down this hill, and over the next."
+    ]
+  },
+  {
+    "id": "fc.looks",
+    "sentences": [
+      "This is what courage looks like: not knowing where the path ends, and wanting to walk it anyway."
+    ]
+  },
+  {
+    "id": "fc.breathe",
+    "sentences": [
+      "Breathe.",
+      "With every breath out, it lights a little further ahead."
+    ]
+  },
+  {
+    "id": "fc.behind",
+    "sentences": [
+      "The wind is behind you now.",
+      "It is going the same way you are."
+    ]
+  },
+  {
+    "id": "fc.gather",
+    "sentences": [
+      "Notice the light of the path drawing in, gathering at your fingertips."
+    ]
+  },
+  {
+    "id": "fc.carry",
+    "sentences": [
+      "Going on is not something you have to find each time.",
+      "You carry it."
+    ]
+  },
+  {
+    "id": "fc.pickup",
+    "sentences": [
+      "Pick up the weight again.",
+      "It is lighter than it was."
+    ]
+  },
+  {
+    "id": "fc.day",
+    "sentences": [
+      "When you walk back into your day, the path goes with you.",
+      "There is always more of it, and you can always walk on."
+    ]
+  },
+  {
+    "id": "fk.look",
+    "sentences": [
+      "Look down, by your feet.",
+      "Something is opening."
+    ]
+  },
+  {
+    "id": "fk.bloom",
+    "sentences": [
+      "One small flower, then another.",
+      "The wider you open your arms, the further they bloom: across the top of the hill, down the slope, and over the next."
+    ]
+  },
+  {
+    "id": "fk.dand",
+    "sentences": [
+      "And there, among them, dandelions.",
+      "White and round, waiting for the wind."
+    ]
+  },
+  {
+    "id": "fk.blow",
+    "sentences": [
+      "Bring one hand close to your mouth, and blow, gently."
+    ]
+  },
+  {
+    "id": "fk.seeds",
+    "sentences": [
+      "The seeds lift off.",
+      "Hundreds of them, floating up into the light, and the wind carries them away, over the hills, further than you can see."
+    ]
+  },
+  {
+    "id": "fk.land",
+    "sentences": [
+      "Wherever they land, something will grow.",
+      "You don’t need to see where.",
+      "You only need to let them go."
+    ]
+  },
+  {
+    "id": "fk.looks",
+    "sentences": [
+      "This is what kindness looks like: not the weight going away, but things blooming around you anyway."
+    ]
+  },
+  {
+    "id": "fk.gather",
+    "sentences": [
+      "Notice a few seeds drifting back, settling on your fingertips."
+    ]
+  },
+  {
+    "id": "fk.self",
+    "sentences": [
+      "Be as kind to yourself as you were to the hill."
+    ]
+  },
+  {
+    "id": "fk.pickup",
+    "sentences": [
+      "Pick up the weight again.",
+      "It is lighter, with all this around you."
+    ]
+  },
+  {
+    "id": "s4.field.a",
+    "sentences": [
+      "Whatever you found up on that hill, you don’t have to hold on to the feeling to keep it.",
+      "It’s already yours.",
+      "It doesn’t end when the session does."
+    ]
+  },
+  {
+    "id": "s4.field.courage",
+    "sentences": [
+      "The path goes on, and so will you.",
+      "A little braver this time."
+    ]
+  },
+  {
+    "id": "s4.field.kindness",
+    "sentences": [
+      "Somewhere, a seed you let go of is landing.",
+      "And you will go on, a little kinder this time."
+    ]
+  },
+  {
+    "id": "s1.open.head",
+    "sentences": [
+      "Sit comfortably, facing the screen, with your head level.",
+      "We’re going to breathe together.",
+      "As you breathe in, let your chin lift a little.",
+      "As you breathe out, let it come back down."
+    ]
+  },
+  {
+    "id": "s1.c1.in.head",
+    "sentences": [
+      "Breathe in — let your chin lift."
+    ]
+  },
+  {
+    "id": "s1.c1.out.head",
+    "sentences": [
+      "Now let it go — your head comes back down."
+    ]
+  },
+  {
+    "id": "s1.close.head",
+    "sentences": [
+      "Let your head rest, level and easy."
+    ]
+  },
+  {
+    "id": "pre.a",
+    "sentences": [
+      "Welcome.",
+      "Over the next half hour, nothing is being asked of you except this: breathe when I say breathe, listen when I say listen, and move when I say move.",
+      "There’s no right way to feel about any of it."
+    ]
+  },
+  {
+    "id": "pre.b",
+    "sentences": [
+      "Get comfortable.",
+      "When you’re ready, we’ll begin."
+    ]
+  },
+  {
+    "id": "s2.m1.a",
+    "sentences": [
+      "You don’t have to relax on command — just notice what’s actually here.",
+      "The weight of your body.",
+      "The sound of your own breath."
+    ]
+  },
+  {
+    "id": "s2.m1.b",
+    "sentences": [
+      "You don’t need to change anything yet.",
+      "Be comfortable."
+    ]
+  },
+  {
+    "id": "s2.m2.a",
+    "sentences": [
+      "At some point in the next few minutes, a thought is going to show up.",
+      "Maybe it already has."
+    ]
+  },
+  {
+    "id": "s2.m2.b",
+    "sentences": [
+      "It might be about today.",
+      "About someone you haven’t resolved something with.",
+      "About yourself."
+    ]
+  },
+  {
+    "id": "s2.m2.c",
+    "sentences": [
+      "When it comes — don’t chase it, and don’t push it out.",
+      "Just see that it’s there.",
+      "The way you’d notice a sound in another room.",
+      "You don’t have to go check on it."
+    ]
+  },
+  {
+    "id": "s2.m3.a",
+    "sentences": [
+      "Notice — it arrived from somewhere."
+    ]
+  },
+  {
+    "id": "s2.m3.b",
+    "sentences": [
+      "And if you leave it alone, completely alone, it will go somewhere too."
+    ]
+  },
+  {
+    "id": "s2.m3.c",
+    "sentences": [
+      "You don’t have to help it leave.",
+      "You don’t have to hold the door for it either."
+    ]
+  },
+  {
+    "id": "s2.m3.d",
+    "sentences": [
+      "There it goes."
+    ]
+  },
+  {
+    "id": "s2.m4.a",
+    "sentences": [
+      "Notice what’s underneath, once you stop chasing the thought and stop fighting it."
+    ]
+  },
+  {
+    "id": "s2.m4.b",
+    "sentences": [
+      "That underneath place — that’s not empty.",
+      "That’s just you, without the argument."
+    ]
+  },
+  {
+    "id": "s2.m5.a",
+    "sentences": [
+      "Whatever is actually true for you right now — the good, the unresolved, the tired, the fine — is allowed to be true.",
+      "You don’t have to fix it before you’re allowed to rest in it."
+    ]
+  },
+  {
+    "id": "s2.m5.b",
+    "sentences": [
+      "You are not behind.",
+      "You are not late to your own life.",
+      "You are exactly where you are."
+    ]
+  },
+  {
+    "id": "s2.m6.a",
+    "sentences": [
+      "In a little while, there’s somewhere I’m going to ask you to go.",
+      "For now — just breathe.",
+      "Nothing to solve."
+    ]
+  },
+  {
+    "id": "s2.m6.b",
+    "sentences": [
+      "When you hear the door, you’ll know we’re moving on.",
+      "Stay exactly as you are until then."
+    ]
+  },
+  {
+    "id": "s3.a.1",
+    "sentences": [
+      "There’s a door in front of you."
+    ]
+  },
+  {
+    "id": "s3.a.2",
+    "sentences": [
+      "It’s already open."
+    ]
+  },
+  {
+    "id": "s3.a.3",
+    "sentences": [
+      "Step through."
+    ]
+  },
+  {
+    "id": "s3.a.eyes",
+    "sentences": [
+      "Now notice."
+    ]
+  },
+  {
+    "id": "s3.a.g.open",
+    "sentences": [
+      "It’s closed, and you wonder what is beyond it.",
+      "You grab the handles with both your hands, and slowly part them."
+    ]
+  },
+  {
+    "id": "s3.a.h.open",
+    "sentences": [
+      "Bring both hands together in front of you, as if you were holding the two handles.",
+      "Now let them drift apart, slowly."
+    ]
+  },
+  {
+    "id": "s3.a.eyes.close",
+    "sentences": [
+      "Close your eyes."
+    ]
+  },
+  {
+    "id": "s3.a.cave.eyes",
+    "sentences": [
+      "Keep your eyes open a little longer."
+    ]
+  },
+  {
+    "id": "s3.b.1",
+    "sentences": [
+      "You’re somewhere else now."
+    ]
+  },
+  {
+    "id": "s3.b.2",
+    "sentences": [
+      "Under your feet — soft ground, damp, cool.",
+      "Somewhere close, water is moving.",
+      "Above you, more sky than you’re used to seeing at once."
+    ]
+  },
+  {
+    "id": "s3.b.3",
+    "sentences": [
+      "This place doesn’t need you to understand it.",
+      "It just needs you to walk."
+    ]
+  },
+  {
+    "id": "s3.b.4",
+    "sentences": [
+      "So walk."
+    ]
+  },
+  {
+    "id": "s3.c.1a",
+    "sentences": [
+      "Ahead of you, the path narrows."
+    ]
+  },
+  {
+    "id": "s3.c.1b",
+    "sentences": [
+      "And gradually the wind picks up — not dangerous, just insistent, like it’s testing you."
+    ]
+  },
+  {
+    "id": "s3.c.2",
+    "sentences": [
+      "There’s a weight to carry here.",
+      "Maybe it’s literal — a stone, a bag, something heavy in your arms.",
+      "Maybe it’s just tiredness.",
+      "Either way, it’s yours to carry."
+    ]
+  },
+  {
+    "id": "s3.c.3",
+    "sentences": [
+      "And you keep walking.",
+      "One step doesn’t need to know about the next one."
+    ]
+  },
+  {
+    "id": "s3.c.4a",
+    "sentences": [
+      "It’s a bit harder now."
+    ]
+  },
+  {
+    "id": "s3.c.4b",
+    "sentences": [
+      "The wind is louder.",
+      "Your arms are tired."
+    ]
+  },
+  {
+    "id": "s3.c.5",
+    "sentences": [
+      "And still — you’re still walking."
+    ]
+  },
+  {
+    "id": "s3.d.intro1",
+    "sentences": [
+      "Here’s what’s true, even now, even tired, even carrying what you’re carrying:"
+    ]
+  },
+  {
+    "id": "s3.d.intro1.cave",
+    "sentences": [
+      "Here’s what’s true, even here, even in the dark, even with every echo you brought down with you:"
+    ]
+  },
+  {
+    "id": "s3.d.intro2",
+    "sentences": [
+      "You get to decide who you are in this exact moment.",
+      "Not who you were an hour ago.",
+      "Not who you’ll have to be tomorrow.",
+      "Just now."
+    ]
+  },
+  {
+    "id": "s3.d.kindness",
+    "sentences": [
+      "And right now — despite the wind, despite the weight — even with all this, you choose to be kind.",
+      "Because you hold up what is good in you."
+    ]
+  },
+  {
+    "id": "s3.d.acceptance",
+    "sentences": [
+      "And right now — despite the wind, despite the weight — you choose acceptance.",
+      "Not giving up, and not pretending it’s easy — just letting what’s here be here, and walking on with it."
+    ]
+  },
+  {
+    "id": "s3.d.courage",
+    "sentences": [
+      "And right now — despite the wind, despite the weight — you choose courage.",
+      "Not the absence of the wind — just deciding to walk into it anyway."
+    ]
+  },
+  {
+    "id": "s3.d.calm",
+    "sentences": [
+      "And right now — despite the wind, despite the weight — you choose calm.",
+      "Not because everything’s resolved — because you’re allowed to rest before it is."
+    ]
+  },
+  {
+    "id": "s3.d.open",
+    "sentences": [
+      "The path ahead of you opens."
+    ]
+  },
+  {
+    "id": "s3.d.open.cave",
+    "sentences": [
+      "The dark opens around you."
+    ]
+  },
+  {
+    "id": "s3.e.open",
+    "sentences": [
+      "Open your eyes when you’re ready."
+    ]
+  },
+  {
+    "id": "s3.e.raise",
+    "sentences": [
+      "Raise your hands.",
+      "Let’s see what happens."
+    ]
+  },
+  {
+    "id": "s3.e.raise.acceptance",
+    "sentences": [
+      "Let your arms hang low, and open them out to your sides, palms facing forward.",
+      "Breathe out as they open.",
+      "Let’s see what happens."
+    ]
+  },
+  {
+    "id": "s3.f.kindness",
+    "sentences": [
+      "Something’s happening above you.",
+      "One small light, then another.",
+      "Across the roof of the cave, warm points of light are waking, like glow-worms.",
+      "The wider you open your arms, the further they spread, until the whole dark is lit, and the lake beneath you holds every one of them.",
+      "This is what kindness looks like: not the dark going away, but the dark being lit, softly, from the inside."
+    ]
+  },
+  {
+    "id": "s3.f.acceptance",
+    "sentences": [
+      "Look at the water.",
+      "It’s moving: everything that fell into it today is still rippling across it, crossing, breaking.",
+      "Keep your arms open, and be still.",
+      "You don’t have to calm it.",
+      "Just let it be as it is.",
+      "And watch.",
+      "It settles.",
+      "The rings grow wider and fainter, until the surface is so still that it holds an image.",
+      "Look.",
+      "That’s you.",
+      "Not the ripples.",
+      "The one the water shows you when it’s still."
+    ]
+  },
+  {
+    "id": "s3.f.courage",
+    "sentences": [
+      "Bring both hands up in front of your chest, palms facing each other, as if you were holding a ball of air between them.",
+      "Feel it there.",
+      "The wind keeps moving all around you, but between your hands the air is still: a small pocket of calm, and you are the one holding it.",
+      "Now, slowly, open your arms wider, and let the pocket grow with them, until the still air reaches all the way around you.",
+      "This is what courage looks like: not a fearless place, just a held one."
+    ]
+  },
+  {
+    "id": "s3.f.calm",
+    "sentences": [
+      "The wind around you slows first, then the water sound, then even your own heartbeat feels less urgent.",
+      "The wider you open your arms, the further out the stillness spreads — like you’re the center of it, not the target of it.",
+      "This is what calm looks like when it isn’t forced.",
+      "It just spreads, because you stopped fighting it."
+    ]
+  },
+  {
+    "id": "s3.g.1",
+    "sentences": [
+      "Let your hands come down, slowly, whenever you’re ready."
+    ]
+  },
+  {
+    "id": "s3.g.1.acceptance",
+    "sentences": [
+      "Let your arms come back to your sides, slowly, whenever you’re ready."
+    ]
+  },
+  {
+    "id": "s3.g.2.kindness",
+    "sentences": [
+      "The flowers don’t need your hands to keep them open.",
+      "They are already blooming."
+    ]
+  },
+  {
+    "id": "kind.chest",
+    "sentences": [
+      "Place your hand on your chest, over your heart."
+    ]
+  },
+  {
+    "id": "kind.chest.h",
+    "sentences": [
+      "Just rest your hand there, at the centre of your chest."
+    ]
+  },
+  {
+    "id": "kind.bloom",
+    "sentences": [
+      "Feel it, under your hand.",
+      "Something is opening there.",
+      "A flower, over your heart."
+    ]
+  },
+  {
+    "id": "kind.spread",
+    "sentences": [
+      "Now take your hand away, slowly, and open both hands out in front of you.",
+      "Wherever they go, let the flowers follow."
+    ]
+  },
+  {
+    "id": "kind.around",
+    "sentences": [
+      "They open all around you now.",
+      "On every side."
+    ]
+  },
+  {
+    "id": "kind.looks",
+    "sentences": [
+      "This is what kindness does.",
+      "It begins in you, and it grows wherever you let it go."
+    ]
+  },
+  {
+    "id": "s3.g.2.acceptance",
+    "sentences": [
+      "You don’t have to keep your arms open for the water to stay still.",
+      "It was always still, underneath."
+    ]
+  },
+  {
+    "id": "s3.g.2.courage",
+    "sentences": [
+      "You don’t have to keep your arms open to hold the calm you made.",
+      "It’s already yours, and it moves with you."
+    ]
+  },
+  {
+    "id": "s3.g.2.calm",
+    "sentences": [
+      "The stillness doesn’t need your arms held wide to stay.",
+      "It has already settled, and it’s already yours."
+    ]
+  },
+  {
+    "id": "s3.g.3.kindness",
+    "sentences": [
+      "When you walk out of here and back into your day, the kindness goes with you.",
+      "It doesn’t need anything from you to stay."
+    ]
+  },
+  {
+    "id": "s3.g.3.acceptance",
+    "sentences": [
+      "When you walk out of here and back into your day, this room goes with you.",
+      "Whatever arrives, there will be space for it."
+    ]
+  },
+  {
+    "id": "s3.g.3.courage",
+    "sentences": [
+      "When you walk out of here and back into your day, this held place goes with you.",
+      "You can find it again whenever you need it."
+    ]
+  },
+  {
+    "id": "s3.g.3.calm",
+    "sentences": [
+      "When you walk out of here and back into your day, the stillness goes with you.",
+      "It will still be there when you need it."
+    ]
+  },
+  {
+    "id": "s3.f2.a",
+    "sentences": [
+      "Now, gently, bring the tip of your thumb to the tip of your first finger.",
+      "On both hands."
+    ]
+  },
+  {
+    "id": "s3.f2.word.kindness",
+    "sentences": [
+      "Notice the small lights drifting toward your fingertips."
+    ]
+  },
+  {
+    "id": "s3.f2.word.acceptance",
+    "sentences": [
+      "Notice the stillness of the water drawing in, gathering at your fingertips."
+    ]
+  },
+  {
+    "id": "s3.f2.word.courage",
+    "sentences": [
+      "Notice the stillness around you drawing in, gathering at your fingertips."
+    ]
+  },
+  {
+    "id": "s3.f2.word.calm",
+    "sentences": [
+      "Notice the quiet around you drawing in, gathering at your fingertips."
+    ]
+  },
+  {
+    "id": "s3.f2.b",
+    "sentences": [
+      "You don’t have to reach for it.",
+      "It already knows where you are.",
+      "Hold it there, at your fingertips.",
+      "Small.",
+      "Yours."
+    ]
+  },
+  {
+    "id": "s3.f2.hint1",
+    "sentences": [
+      "Thumb to first finger.",
+      "There’s no wrong way to do it."
+    ]
+  },
+  {
+    "id": "s3.f2.timeout1",
+    "sentences": [
+      "That’s alright.",
+      "It’s gathering anyway."
+    ]
+  },
+  {
+    "id": "s3.f2.chest",
+    "sentences": [
+      "Now bring your fingertips to the center of your chest."
+    ]
+  },
+  {
+    "id": "s3.f2.hint2",
+    "sentences": [
+      "Just the fingertips, resting at the center of your chest."
+    ]
+  },
+  {
+    "id": "s3.f2.timeout2",
+    "sentences": [
+      "That’s alright.",
+      "It finds its way in."
+    ]
+  },
+  {
+    "id": "s3.f2.letin",
+    "sentences": [
+      "Let it in.",
+      "It was never only around you.",
+      "It was always this: something you carry, not something you visit."
+    ]
+  },
+  {
+    "id": "s3.g.look",
+    "sentences": [
+      "And look: what went in, stayed."
+    ]
+  },
+  {
+    "id": "s4.a",
+    "sentences": [
+      "Whatever you noticed today — the thought you watched without chasing it, the thing you chose to carry it anyway and keep walking — you don’t have to hold onto the feeling to keep what you learned from it.",
+      "It’s already yours.",
+      "It doesn’t expire when the session ends."
+    ]
+  },
+  {
+    "id": "s4.b",
+    "sentences": [
+      "One more breath.",
+      "In..."
+    ]
+  },
+  {
+    "id": "s4.c",
+    "sentences": [
+      "...and out."
+    ]
+  },
+  {
+    "id": "s4.e",
+    "sentences": [
+      "You don’t need to see it to have it."
+    ]
+  },
+  {
+    "id": "s4.d",
+    "sentences": [
+      "That’s it for today."
+    ]
+  },
+  {
+    "id": "br.cave.s2.a",
+    "sentences": [
+      "You’re standing at the mouth of a cave.",
+      "Behind you, the day: wind, a bird somewhere, the ordinary noise of being outside.",
+      "In front of you, cool air, and a quiet that has been there much longer than you have."
+    ]
+  },
+  {
+    "id": "br.cave.s2.b",
+    "sentences": [
+      "In your hand there is a small lantern.",
+      "It gives enough light for the next few steps.",
+      "That is all the light you need."
+    ]
+  },
+  {
+    "id": "br.cave.s2.c",
+    "sentences": [
+      "Walk in."
+    ]
+  },
+  {
+    "id": "br.cave.s2.d",
+    "sentences": [
+      "The light behind you gets smaller with every step, until it is only a bright shape at your back."
+    ]
+  },
+  {
+    "id": "br.cave.s2.e",
+    "sentences": [
+      "Pay attention to the sounds of the cave.",
+      "Water dripping, somewhere deep.",
+      "Your own footsteps, coming back to you."
+    ]
+  },
+  {
+    "id": "br.cave.a.1",
+    "sentences": [
+      "As you go on, you find yourself in a wide chamber.",
+      "You can’t see the far wall, but you can hear it."
+    ]
+  },
+  {
+    "id": "br.cave.a.2",
+    "sentences": [
+      "At this place, take a moment to notice what your mind is saying.",
+      "There is always something.",
+      "A worry.",
+      "A plan.",
+      "A sentence about yourself that you’ve heard many times before."
+    ]
+  },
+  {
+    "id": "br.cave.a.3",
+    "sentences": [
+      "When one comes, let it be spoken into the cave, like this."
+    ]
+  },
+  {
+    "id": "br.cave.echo1",
+    "sentences": [
+      "I should have said something."
+    ]
+  },
+  {
+    "id": "br.cave.b.1",
+    "sentences": [
+      "Hear it come back from the walls.",
+      "It’s a thought, but it doesn’t sound like the truth any more.",
+      "It’s like an echo.",
+      "Smaller.",
+      "Further away."
+    ]
+  },
+  {
+    "id": "br.cave.b.2",
+    "sentences": [
+      "And listen: it is going.",
+      "Each time it comes back, it is quieter.",
+      "You don’t have to make it leave.",
+      "Stone does that by itself."
+    ]
+  },
+  {
+    "id": "br.cave.b.3",
+    "sentences": [
+      "Here’s another one."
+    ]
+  },
+  {
+    "id": "br.cave.echo2",
+    "sentences": [
+      "These things seem to never end."
+    ]
+  },
+  {
+    "id": "br.cave.b.4",
+    "sentences": [
+      "Let it go into the dark, and listen to it come back, and fade."
+    ]
+  },
+  {
+    "id": "br.cave.live.1",
+    "sentences": [
+      "Now it’s your turn.",
+      "Say what’s on your mind, out loud.",
+      "Then listen to where it goes."
+    ]
+  },
+  {
+    "id": "br.cave.live.2",
+    "sentences": [
+      "Your own voice goes out into the darkness and comes back, softer each time...",
+      "until the cave keeps it."
+    ]
+  },
+  {
+    "id": "br.cave.b.5",
+    "sentences": [
+      "This is how thoughts are.",
+      "They arrive, they sound, they come back, and they fade.",
+      "What stays is the cave, and you, listening."
+    ]
+  },
+  {
+    "id": "br.cave.c.1",
+    "sentences": [
+      "Soon your lantern flickers."
+    ]
+  },
+  {
+    "id": "br.cave.c.2",
+    "sentences": [
+      "And goes out."
+    ]
+  },
+  {
+    "id": "br.cave.c.3",
+    "sentences": [
+      "It is completely dark.",
+      "You can’t see your hands.",
+      "You don’t know how big this place is, or what is in it."
+    ]
+  },
+  {
+    "id": "br.cave.c.4",
+    "sentences": [
+      "Notice what your mind does now.",
+      "It wants to know.",
+      "It wants a plan.",
+      "It starts to make up what could be out there."
+    ]
+  },
+  {
+    "id": "br.cave.c.5",
+    "sentences": [
+      "You don’t have to answer it.",
+      "You don’t have to know.",
+      "Be still.",
+      "Feel the ground under your feet.",
+      "It is still there.",
+      "It was always there; the light only showed it to you."
+    ]
+  },
+  {
+    "id": "br.cave.c.6",
+    "sentences": [
+      "Listen.",
+      "The water is still dripping.",
+      "The cave is still around you.",
+      "Nothing has changed except that you can’t see it.",
+      "And you’re still here, and breathing."
+    ]
+  },
+  {
+    "id": "br.cave.c.7",
+    "sentences": [
+      "It is possible to stand in the dark and be all right."
+    ]
+  },
+  {
+    "id": "br.cave.lead",
+    "sentences": [
+      "Somewhere off to one side, far away, a thin line of daylight.",
+      "You didn’t need it to stand here.",
+      "But it’s there."
+    ]
+  },
+  {
+    "id": "br.cave.return",
+    "sentences": [
+      "The echoes have gone quiet.",
+      "Walk towards the light, and let the cave fall behind you.",
+      "It will still be here, still and dark and patient, if you ever need to come back and listen."
+    ]
+  },
+  {
+    "id": "br.cave.eyes.close1",
+    "sentences": [
+      "Now close your eyes, and keep the lantern in your hand.",
+      "From here on, the cave is something you hear."
+    ]
+  },
+  {
+    "id": "br.cave.eyes.open1",
+    "sentences": [
+      "Open your eyes for a moment, and look at the small flame."
+    ]
+  },
+  {
+    "id": "br.cave.eyes.close2",
+    "sentences": [
+      "Close your eyes again.",
+      "In the dark, it makes no difference."
+    ]
+  },
+  {
+    "id": "cave.ring.1",
+    "sentences": [
+      "Somewhere in the dark in front of you, there is a faint ring of light, set into the rock.",
+      "It wasn’t there before.",
+      "Or you couldn’t see it before."
+    ]
+  },
+  {
+    "id": "cave.ring.eyes",
+    "sentences": [
+      "Open your eyes, and look at it."
+    ]
+  },
+  {
+    "id": "cave.ring.2",
+    "sentences": [
+      "It goes deeper.",
+      "Below the echoes, below the chamber, to where the thoughts come from."
+    ]
+  },
+  {
+    "id": "cave.ring.g.open",
+    "sentences": [
+      "Open it the way you opened the door: hands together in front of you, then slowly apart."
+    ]
+  },
+  {
+    "id": "cave.ring.3",
+    "sentences": [
+      "Go through."
+    ]
+  },
+  {
+    "id": "cave.ring.eyes.close",
+    "sentences": [
+      "Close your eyes."
+    ]
+  },
+  {
+    "id": "cave.lake.1",
+    "sentences": [
+      "You’re standing at the edge of an underground lake.",
+      "The air is still.",
+      "The water is so dark and so still that you can’t tell where it begins."
+    ]
+  },
+  {
+    "id": "cave.lake.2",
+    "sentences": [
+      "Every so often, a drop falls from the roof into the water.",
+      "Listen.",
+      "A small sound.",
+      "Rings spreading out across the surface.",
+      "And then the water is still again.",
+      "Nobody had to calm it."
+    ]
+  },
+  {
+    "id": "cave.lake.3",
+    "sentences": [
+      "This is how thoughts move down here.",
+      "Up in the chamber they were echoes.",
+      "Down here, each one is only a drop: it lands, it spreads, and it settles."
+    ]
+  },
+  {
+    "id": "cave.lake.4",
+    "sentences": [
+      "You are not the drop.",
+      "You are not even the rings.",
+      "You are the water: the whole of it, still underneath, holding every drop that falls."
+    ]
+  },
+  {
+    "id": "cave.lake.kindness",
+    "sentences": [
+      "Far above you, in the chamber, you can still hear someone saying it.",
+      "Listen to them the way you would listen to a friend who is hurting.",
+      "Not to argue with them.",
+      "Just to hear them."
+    ]
+  },
+  {
+    "id": "cave.lake.acceptance",
+    "sentences": [
+      "Some drops are heavy.",
+      "Some keep falling in the same place.",
+      "The water takes every one of them.",
+      "It doesn’t choose which ones it will hold."
+    ]
+  },
+  {
+    "id": "cave.back.1",
+    "sentences": [
+      "Now turn back towards the ring of light, and go up through it, the way you came."
+    ]
+  },
+  {
+    "id": "cave.back.2",
+    "sentences": [
+      "As you come up into the chamber, notice: one of the thoughts has come up with you.",
+      "It’s close, a grey shape walking next to you, and it keeps trying to get in front of you, so that you have to look through it to see anything else."
+    ]
+  },
+  {
+    "id": "cave.back.5",
+    "sentences": [
+      "It’s still there, walking with you.",
+      "And you can still see the way ahead."
+    ]
+  },
+  {
+    "id": "cave.light.1",
+    "sentences": [
+      "Hold one hand in front of you, loosely cupped, as if you were carrying the lantern."
+    ]
+  },
+  {
+    "id": "cave.light.2",
+    "sentences": [
+      "It’s lit again.",
+      "It was never the lantern’s light.",
+      "You brought it up with you."
+    ]
+  },
+  {
+    "id": "br.port.s2.a",
+    "sentences": [
+      "In front of you, a gate of soft light, standing upright, about the height of a door.",
+      "On the other side, you can just make out a wide, pale sky."
+    ]
+  },
+  {
+    "id": "br.port.s2.b",
+    "sentences": [
+      "Step through."
+    ]
+  },
+  {
+    "id": "br.port.a.2",
+    "sentences": [
+      "You’re inside your own mind now.",
+      "It’s an open plain under a wide sky, and the sky is full of weather.",
+      "These are your impressions: the things today left on you."
+    ]
+  },
+  {
+    "id": "br.port.a.3",
+    "sentences": [
+      "Look.",
+      "That one is a low grey cloud, sitting heavy over the hills."
+    ]
+  },
+  {
+    "id": "br.port.a.4",
+    "sentences": [
+      "That one is a gust that keeps coming back."
+    ]
+  },
+  {
+    "id": "br.port.a.5",
+    "sentences": [
+      "Somewhere, a small, bright patch where the sun gets through."
+    ]
+  },
+  {
+    "id": "br.port.a.6",
+    "sentences": [
+      "They’re not you.",
+      "They are weather, and you are the plain they move over."
+    ]
+  },
+  {
+    "id": "br.port.b.1",
+    "sentences": [
+      "There’s one more portal.",
+      "It isn’t ahead of you this time.",
+      "It’s above.",
+      "Let yourself rise through it, slowly, the way a breath rises."
+    ]
+  },
+  {
+    "id": "br.port.b.2",
+    "sentences": [
+      "Now you’re high above the plain.",
+      "Look down.",
+      "There you are: a small person, standing in an open field, with weather moving over them."
+    ]
+  },
+  {
+    "id": "br.port.b.3",
+    "sentences": [
+      "Look at that person kindly, the way you’d look at a friend from a distance.",
+      "They’ve had a long day.",
+      "Some of the weather is heavy.",
+      "What would you want them to know?"
+    ]
+  },
+  {
+    "id": "br.port.b.4",
+    "sentences": [
+      "From up here, you can see that the clouds are moving.",
+      "All of them.",
+      "Even the heavy one.",
+      "From down there, it looked like it would stay for ever."
+    ]
+  },
+  {
+    "id": "br.port.c.1",
+    "sentences": [
+      "Now go back down, through the portal, to the plain.",
+      "To the person standing there.",
+      "Be them again."
+    ]
+  },
+  {
+    "id": "br.port.c.2",
+    "sentences": [
+      "And as you land, notice: one of the clouds has come down with you.",
+      "It’s at ground level now, a grey shape walking next to you.",
+      "And it keeps trying to get in front of you, to walk where you’re walking, so that you have to look through it to see anything else."
+    ]
+  },
+  {
+    "id": "br.port.c.3",
+    "sentences": [
+      "Let it walk beside you instead.",
+      "Not in front.",
+      "Beside."
+    ]
+  },
+  {
+    "id": "br.port.c.4",
+    "sentences": [
+      "You don’t have to make it leave.",
+      "You don’t have to like it.",
+      "Just keep it to one side, where you can see it and still see the way ahead."
+    ]
+  },
+  {
+    "id": "br.port.c.5",
+    "sentences": [
+      "It’s still there, walking with you.",
+      "And you can still see the hills."
+    ]
+  },
+  {
+    "id": "br.port.lead",
+    "sentences": [
+      "You’ve been inside, and you’ve been above, and now you’re back on your own two feet with the weather walking beside you."
+    ]
+  },
+  {
+    "id": "br.port.return",
+    "sentences": [
+      "Open your eyes now.",
+      "It’s time to come back, the way you came, one portal at a time."
+    ]
+  },
+  {
+    "id": "br.port.eyes.close1",
+    "sentences": [
+      "Close your eyes now.",
+      "You won’t need them in here."
+    ]
+  },
+  {
+    "id": "br.port.eyes.open1",
+    "sentences": [
+      "Open your eyes, and look up."
+    ]
+  },
+  {
+    "id": "br.port.eyes.close2",
+    "sentences": [
+      "Close your eyes again."
+    ]
+  },
+  {
+    "id": "br.port.eyes.open2",
+    "sentences": [
+      "Open your eyes for a moment."
+    ]
+  },
+  {
+    "id": "br.port.eyes.close3",
+    "sentences": [
+      "Now close your eyes, and walk on with it beside you."
+    ]
+  },
+  {
+    "id": "br.end",
+    "sentences": [
+      "Take a slow breath.",
+      "And when you’re ready, open your eyes."
+    ]
+  },
+  {
+    "id": "br.cave.g.lantern",
+    "sentences": [
+      "Imagine holding it in your hand as you go on."
+    ]
+  },
+  {
+    "id": "br.cave.g.reach",
+    "sentences": [
+      "When a thought comes, open your hand and reach slowly out into the dark."
+    ]
+  },
+  {
+    "id": "br.cave.h.reach",
+    "sentences": [
+      "Let your hand move slowly away from you, out into the dark, and let the thought go with it."
+    ]
+  },
+  {
+    "id": "br.cave.g.still",
+    "sentences": [
+      "Let yourself relax.",
+      "And stay still."
+    ]
+  },
+  {
+    "id": "br.cave.g.turn",
+    "sentences": [
+      "Turn your head a little, towards the line of daylight."
+    ]
+  },
+  {
+    "id": "br.port.g.open",
+    "sentences": [
+      "Raise both hands in front of you, close together.",
+      "Then slowly part them, like opening a curtain."
+    ]
+  },
+  {
+    "id": "br.port.h.open",
+    "sentences": [
+      "Hands together in front of you, a little above your chest.",
+      "Now let them drift apart, slowly."
+    ]
+  },
+  {
+    "id": "br.port.g.rise",
+    "sentences": [
+      "Lift your chin, and let your arms float up a little."
+    ]
+  },
+  {
+    "id": "br.port.h.rise",
+    "sentences": [
+      "Let your chin lift, and your hands rise, as slowly as a breath."
+    ]
+  },
+  {
+    "id": "br.port.g.sweep",
+    "sentences": [
+      "With one hand, slowly move the grey shape from in front of you to your side."
+    ]
+  },
+  {
+    "id": "br.port.h.sweep",
+    "sentences": [
+      "Raise one hand in front of your chest, and slowly move it to one side."
+    ]
+  },
+  {
+    "id": "br.port.h.slow",
+    "sentences": [
+      "Slowly.",
+      "Let it go at its own pace."
+    ]
+  },
+  {
+    "id": "br.port.exit.1",
+    "sentences": [
+      "Above you, the opening you rose through is still there.",
+      "Bring your palms together at your chest, slowly, and let it close."
+    ]
+  },
+  {
+    "id": "br.port.exit.2",
+    "sentences": [
+      "And in front of you, the gate you came in by.",
+      "Palms together once more, and let it close."
+    ]
+  },
+  {
+    "id": "br.port.exit.3",
+    "sentences": [
+      "Both are closed.",
+      "Let your eyes close for a moment.",
+      "You’re back in the room, on your own two feet.",
+      "You don’t have to go back through them to keep the view from above.",
+      "You can always rise a little and look down kindly."
+    ]
+  },
+  {
+    "id": "br.port.h.palms",
+    "sentences": [
+      "Bring your palms together at your chest, and hold them there for a moment."
+    ]
+  }
+]

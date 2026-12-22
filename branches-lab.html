@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Branch Sound Lab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+    <style>
+      :root { --ink: #2c2b33; --soft: #6a6878; --line: rgba(44, 43, 51, 0.12); --bg: #f4f2f7; --card: #fff; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 Manrope, system-ui, sans-serif; }
+      header { padding: 18px 20px 6px; }
+      h1 { margin: 0 0 4px; font-size: 20px; }
+      header p { margin: 0; color: var(--soft); max-width: 70ch; }
+      main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 18px; padding: 12px 20px 30px; }
+      @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+      h2 { font-size: 15px; margin: 18px 0 6px; }
+      .row { display: grid; grid-template-columns: auto auto 1fr 140px; gap: 8px; align-items: center; padding: 6px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin-bottom: 5px; }
+      .row small { display: block; color: var(--soft); font-size: 11px; }
+      button { font: inherit; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+      button.play { background: var(--ink); color: #fff; }
+      aside { position: sticky; top: 10px; align-self: start; }
+      canvas { width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+      table { width: 100%; border-collapse: collapse; margin-top: 10px; background: var(--card); font-size: 12px; }
+      td, th { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+      .ok { color: #2f7a3d; } .off { color: #b0442c; }
+      .bar { display: flex; gap: 8px; margin: 10px 0; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Branch Sound Lab</h1>
+      <p>Every sound in the three side branches. Put headphones on, press Play, and watch where it sits on the map (you are the dot, facing up). Sliders drive the live controls the gestures will drive later. Measure levels plays each cue into a meter and compares it with a narrator sentence.</p>
+    </header>
+    <main>
+      <section id="list"></section>
+      <aside>
+        <canvas id="map" width="840" height="840"></canvas>
+        <div class="bar"><button id="stopall">Stop all</button><button id="measure">Measure levels</button></div>
+        <table id="levels"></table>
+      </aside>
+    </main>
+    <script type="module" src="/src/branches/lab.ts"></script>
+  </body>
+</html>

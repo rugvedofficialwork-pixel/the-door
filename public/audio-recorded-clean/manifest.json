@@ -1,0 +1,580 @@
+{
+  "pre.a": [
+    "pre.a/0.wav",
+    "pre.a/1.wav",
+    "pre.a/2.wav"
+  ],
+  "pre.b": [
+    "pre.b/0.wav",
+    "pre.b/1.wav"
+  ],
+  "s1.open.head": [
+    "s1.open.head/0.wav",
+    "s1.open.head/1.wav",
+    "s1.open.head/2.wav",
+    "s1.open.head/3.wav"
+  ],
+  "s1.c1.in.head": [
+    "s1.c1.in.head/0.wav"
+  ],
+  "s1.c1.hold": [
+    "s1.c1.hold/0.wav"
+  ],
+  "s1.c1.out.head": [
+    "s1.c1.out.head/0.wav"
+  ],
+  "s1.c1.rest": [
+    "s1.c1.rest/0.wav"
+  ],
+  "s1.c2.in": [
+    "s1.c2.in/0.wav",
+    "s1.c2.in/1.wav"
+  ],
+  "s1.c2.hold": [
+    "s1.c2.hold/0.wav"
+  ],
+  "s1.c2.out": [
+    "s1.c2.out/0.wav"
+  ],
+  "s1.c2.rest": [
+    "s1.c2.rest/0.wav"
+  ],
+  "s1.c3.in": [
+    "s1.c3.in/0.wav"
+  ],
+  "s1.c3.hold": [
+    "s1.c3.hold/0.wav"
+  ],
+  "s1.c3.out": [
+    "s1.c3.out/0.wav"
+  ],
+  "s1.c3.rest": [
+    "s1.c3.rest/0.wav"
+  ],
+  "s1.c4.in": [
+    "s1.c4.in/0.wav"
+  ],
+  "s1.c4.hold": [
+    "s1.c4.hold/0.wav"
+  ],
+  "s1.c4.out": [
+    "s1.c4.out/0.wav"
+  ],
+  "s1.c4.rest": [
+    "s1.c4.rest/0.wav"
+  ],
+  "s1.c5.in": [
+    "s1.c5.in/0.wav"
+  ],
+  "s1.c5.hold": [
+    "s1.c5.hold/0.wav"
+  ],
+  "s1.c5.out": [
+    "s1.c5.out/0.wav"
+  ],
+  "s1.c6.one": [
+    "s1.c6.one/0.wav",
+    "s1.c6.one/1.wav"
+  ],
+  "s1.c6.good": [
+    "s1.c6.good/0.wav"
+  ],
+  "s1.close.head": [
+    "s1.close.head/0.wav"
+  ],
+  "s2.m1.a": [
+    "s2.m1.a/0.wav",
+    "s2.m1.a/1.wav",
+    "s2.m1.a/2.wav"
+  ],
+  "s2.m1.b": [
+    "s2.m1.b/0.wav",
+    "s2.m1.b/1.wav"
+  ],
+  "s3.a.eyes": [
+    "s3.a.eyes/0.wav"
+  ],
+  "s3.a.1": [
+    "s3.a.1/0.wav"
+  ],
+  "s3.a.g.open": [
+    "s3.a.g.open/0.wav",
+    "s3.a.g.open/1.wav"
+  ],
+  "s3.a.h.open": [
+    "s3.a.h.open/0.wav",
+    "s3.a.h.open/1.wav"
+  ],
+  "s3.a.3": [
+    "s3.a.3/0.wav"
+  ],
+  "s3.a.eyes.close": [
+    "s3.a.eyes.close/0.wav"
+  ],
+  "s3.b.1": [
+    "s3.b.1/0.wav"
+  ],
+  "s3.b.2": [
+    "s3.b.2/0.wav",
+    "s3.b.2/1.wav",
+    "s3.b.2/2.wav"
+  ],
+  "s3.b.3": [
+    "s3.b.3/0.wav",
+    "s3.b.3/1.wav"
+  ],
+  "s3.b.4": [
+    "s3.b.4/0.wav"
+  ],
+  "s3.c.1a": [
+    "s3.c.1a/0.wav"
+  ],
+  "s3.c.1b": [
+    "s3.c.1b/0.wav"
+  ],
+  "s3.c.2": [
+    "s3.c.2/0.wav",
+    "s3.c.2/1.wav",
+    "s3.c.2/2.wav",
+    "s3.c.2/3.wav"
+  ],
+  "s3.c.3": [
+    "s3.c.3/0.wav",
+    "s3.c.3/1.wav"
+  ],
+  "s3.c.4a": [
+    "s3.c.4a/0.wav"
+  ],
+  "s3.c.4b": [
+    "s3.c.4b/0.wav",
+    "s3.c.4b/1.wav"
+  ],
+  "s3.c.5": [
+    "s3.c.5/0.wav"
+  ],
+  "s3.d.intro1": [
+    "s3.d.intro1/0.wav"
+  ],
+  "s3.d.intro2": [
+    "s3.d.intro2/0.wav",
+    "s3.d.intro2/1.wav",
+    "s3.d.intro2/2.wav",
+    "s3.d.intro2/3.wav"
+  ],
+  "s3.d.courage": [
+    "s3.d.courage/0.wav",
+    "s3.d.courage/1.wav"
+  ],
+  "s3.d.open": [
+    "s3.d.open/0.wav"
+  ],
+  "s3.e.open": [
+    "s3.e.open/0.wav"
+  ],
+  "s3.f.courage": [
+    "s3.f.courage/0.wav",
+    "s3.f.courage/1.wav",
+    "s3.f.courage/2.wav",
+    "s3.f.courage/3.wav",
+    "s3.f.courage/4.wav"
+  ],
+  "s3.f2.a": [
+    "s3.f2.a/0.wav",
+    "s3.f2.a/1.wav"
+  ],
+  "s3.f2.hint1": [
+    "s3.f2.hint1/0.wav",
+    "s3.f2.hint1/1.wav"
+  ],
+  "s3.f2.timeout1": [
+    "s3.f2.timeout1/0.wav",
+    "s3.f2.timeout1/1.wav"
+  ],
+  "s3.f2.word.courage": [
+    "s3.f2.word.courage/0.wav"
+  ],
+  "s3.f2.b": [
+    "s3.f2.b/0.wav",
+    "s3.f2.b/1.wav",
+    "s3.f2.b/2.wav",
+    "s3.f2.b/3.wav",
+    "s3.f2.b/4.wav"
+  ],
+  "s3.f2.chest": [
+    "s3.f2.chest/0.wav"
+  ],
+  "s3.f2.hint2": [
+    "s3.f2.hint2/0.wav"
+  ],
+  "s3.f2.timeout2": [
+    "s3.f2.timeout2/0.wav",
+    "s3.f2.timeout2/1.wav"
+  ],
+  "s3.f2.letin": [
+    "s3.f2.letin/0.wav",
+    "s3.f2.letin/1.wav",
+    "s3.f2.letin/2.wav"
+  ],
+  "s3.g.1": [
+    "s3.g.1/0.wav"
+  ],
+  "s3.g.2.courage": [
+    "s3.g.2.courage/0.wav",
+    "s3.g.2.courage/1.wav"
+  ],
+  "s3.g.look": [
+    "s3.g.look/0.wav"
+  ],
+  "s3.g.3.courage": [
+    "s3.g.3.courage/0.wav",
+    "s3.g.3.courage/1.wav"
+  ],
+  "s4.a": [
+    "s4.a/0.wav",
+    "s4.a/1.wav",
+    "s4.a/2.wav"
+  ],
+  "s4.b": [
+    "s4.b/0.wav",
+    "s4.b/1.wav"
+  ],
+  "s4.c": [
+    "s4.c/0.wav"
+  ],
+  "s4.e": [
+    "s4.e/0.wav"
+  ],
+  "s4.d": [
+    "s4.d/0.wav"
+  ],
+  "s3.d.kindness": [
+    "s3.d.kindness/0.wav",
+    "s3.d.kindness/1.wav"
+  ],
+  "kind.chest": [
+    "kind.chest/0.wav"
+  ],
+  "kind.chest.h": [
+    "kind.chest.h/0.wav"
+  ],
+  "kind.bloom": [
+    "kind.bloom/0.wav",
+    "kind.bloom/1.wav",
+    "kind.bloom/2.wav"
+  ],
+  "kind.spread": [
+    "kind.spread/0.wav",
+    "kind.spread/1.wav"
+  ],
+  "kind.around": [
+    "kind.around/0.wav",
+    "kind.around/1.wav"
+  ],
+  "kind.looks": [
+    "kind.looks/0.wav",
+    "kind.looks/1.wav"
+  ],
+  "s3.g.2.kindness": [
+    "s3.g.2.kindness/0.wav",
+    "s3.g.2.kindness/1.wav"
+  ],
+  "s3.g.3.kindness": [
+    "s3.g.3.kindness/0.wav",
+    "s3.g.3.kindness/1.wav"
+  ],
+  "br.cave.s2.a": [
+    "br.cave.s2.a/0.wav",
+    "br.cave.s2.a/1.wav",
+    "br.cave.s2.a/2.wav"
+  ],
+  "br.cave.s2.b": [
+    "br.cave.s2.b/0.wav",
+    "br.cave.s2.b/1.wav",
+    "br.cave.s2.b/2.wav"
+  ],
+  "br.cave.g.lantern": [
+    "br.cave.g.lantern/0.wav"
+  ],
+  "br.cave.s2.c": [
+    "br.cave.s2.c/0.wav"
+  ],
+  "br.cave.s2.d": [
+    "br.cave.s2.d/0.wav"
+  ],
+  "br.cave.s2.e": [
+    "br.cave.s2.e/0.wav",
+    "br.cave.s2.e/1.wav",
+    "br.cave.s2.e/2.wav"
+  ],
+  "br.cave.a.1": [
+    "br.cave.a.1/0.wav",
+    "br.cave.a.1/1.wav"
+  ],
+  "br.cave.a.2": [
+    "br.cave.a.2/0.wav",
+    "br.cave.a.2/1.wav",
+    "br.cave.a.2/2.wav",
+    "br.cave.a.2/3.wav",
+    "br.cave.a.2/4.wav"
+  ],
+  "br.cave.a.3": [
+    "br.cave.a.3/0.wav"
+  ],
+  "br.cave.echo1": [
+    "br.cave.echo1/0.wav"
+  ],
+  "br.cave.b.1": [
+    "br.cave.b.1/0.wav",
+    "br.cave.b.1/1.wav",
+    "br.cave.b.1/2.wav",
+    "br.cave.b.1/3.wav",
+    "br.cave.b.1/4.wav"
+  ],
+  "br.cave.b.3": [
+    "br.cave.b.3/0.wav"
+  ],
+  "br.cave.echo2": [
+    "br.cave.echo2/0.wav"
+  ],
+  "br.cave.live.1": [
+    "br.cave.live.1/0.wav",
+    "br.cave.live.1/1.wav",
+    "br.cave.live.1/2.wav"
+  ],
+  "br.cave.live.2": [
+    "br.cave.live.2/0.wav",
+    "br.cave.live.2/1.wav"
+  ],
+  "br.cave.b.5": [
+    "br.cave.b.5/0.wav",
+    "br.cave.b.5/1.wav",
+    "br.cave.b.5/2.wav"
+  ],
+  "br.cave.c.1": [
+    "br.cave.c.1/0.wav"
+  ],
+  "br.cave.c.2": [
+    "br.cave.c.2/0.wav"
+  ],
+  "br.cave.c.3": [
+    "br.cave.c.3/0.wav",
+    "br.cave.c.3/1.wav",
+    "br.cave.c.3/2.wav"
+  ],
+  "br.cave.c.4": [
+    "br.cave.c.4/0.wav",
+    "br.cave.c.4/1.wav",
+    "br.cave.c.4/2.wav",
+    "br.cave.c.4/3.wav"
+  ],
+  "br.cave.g.still": [
+    "br.cave.g.still/0.wav",
+    "br.cave.g.still/1.wav"
+  ],
+  "br.cave.c.5": [
+    "br.cave.c.5/0.wav",
+    "br.cave.c.5/1.wav",
+    "br.cave.c.5/2.wav",
+    "br.cave.c.5/3.wav",
+    "br.cave.c.5/4.wav",
+    "br.cave.c.5/5.wav"
+  ],
+  "br.cave.c.6": [
+    "br.cave.c.6/0.wav",
+    "br.cave.c.6/1.wav",
+    "br.cave.c.6/2.wav",
+    "br.cave.c.6/3.wav",
+    "br.cave.c.6/4.wav"
+  ],
+  "br.cave.c.7": [
+    "br.cave.c.7/0.wav"
+  ],
+  "lake.walk": [
+    "lake.walk/0.wav",
+    "lake.walk/1.wav",
+    "lake.walk/2.wav"
+  ],
+  "lake.wet": [
+    "lake.wet/0.wav",
+    "lake.wet/1.wav",
+    "lake.wet/2.wav"
+  ],
+  "lake.water": [
+    "lake.water/0.wav",
+    "lake.water/1.wav"
+  ],
+  "lake.snap": [
+    "lake.snap/0.wav",
+    "lake.snap/1.wav"
+  ],
+  "lake.snap.h": [
+    "lake.snap.h/0.wav",
+    "lake.snap.h/1.wav"
+  ],
+  "lake.flame": [
+    "lake.flame/0.wav"
+  ],
+  "lake.see": [
+    "lake.see/0.wav",
+    "lake.see/1.wav",
+    "lake.see/2.wav"
+  ],
+  "lake.look": [
+    "lake.look/0.wav"
+  ],
+  "lake.drop": [
+    "lake.drop/0.wav",
+    "lake.drop/1.wav",
+    "lake.drop/2.wav"
+  ],
+  "lake.all": [
+    "lake.all/0.wav",
+    "lake.all/1.wav",
+    "lake.all/2.wav"
+  ],
+  "lake.thought": [
+    "lake.thought/0.wav",
+    "lake.thought/1.wav"
+  ],
+  "lake.you": [
+    "lake.you/0.wav"
+  ],
+  "lake.choose.acceptance": [
+    "lake.choose.acceptance/0.wav",
+    "lake.choose.acceptance/1.wav",
+    "lake.choose.acceptance/2.wav"
+  ],
+  "lake.choose.calm": [
+    "lake.choose.calm/0.wav",
+    "lake.choose.calm/1.wav",
+    "lake.choose.calm/2.wav"
+  ],
+  "acc.drops": [
+    "acc.drops/0.wav",
+    "acc.drops/1.wav",
+    "acc.drops/2.wav",
+    "acc.drops/3.wav"
+  ],
+  "acc.yours": [
+    "acc.yours/0.wav",
+    "acc.yours/1.wav"
+  ],
+  "acc.water": [
+    "acc.water/0.wav",
+    "acc.water/1.wav",
+    "acc.water/2.wav",
+    "acc.water/3.wav",
+    "acc.water/4.wav"
+  ],
+  "acc.peace": [
+    "acc.peace/0.wav",
+    "acc.peace/1.wav",
+    "acc.peace/2.wav"
+  ],
+  "acc.blow": [
+    "acc.blow/0.wav",
+    "acc.blow/1.wav"
+  ],
+  "acc.dark": [
+    "acc.dark/0.wav",
+    "acc.dark/1.wav",
+    "acc.dark/2.wav"
+  ],
+  "acc.glow": [
+    "acc.glow/0.wav",
+    "acc.glow/1.wav",
+    "acc.glow/2.wav",
+    "acc.glow/3.wav",
+    "acc.glow/4.wav"
+  ],
+  "acc.glow2": [
+    "acc.glow2/0.wav",
+    "acc.glow2/1.wav"
+  ],
+  "acc.path": [
+    "acc.path/0.wav",
+    "acc.path/1.wav",
+    "acc.path/2.wav"
+  ],
+  "acc.day": [
+    "acc.day/0.wav",
+    "acc.day/1.wav",
+    "acc.day/2.wav"
+  ],
+  "acc.out": [
+    "acc.out/0.wav",
+    "acc.out/1.wav",
+    "acc.out/2.wav"
+  ],
+  "s4.cave.a": [
+    "s4.cave.a/0.wav",
+    "s4.cave.a/1.wav",
+    "s4.cave.a/2.wav"
+  ],
+  "s4.cave.turn": [
+    "s4.cave.turn/0.wav",
+    "s4.cave.turn/1.wav",
+    "s4.cave.turn/2.wav",
+    "s4.cave.turn/3.wav"
+  ],
+  "calm.hand": [
+    "calm.hand/0.wav",
+    "calm.hand/1.wav"
+  ],
+  "calm.breathe": [
+    "calm.breathe/0.wav",
+    "calm.breathe/1.wav",
+    "calm.breathe/2.wav",
+    "calm.breathe/3.wav"
+  ],
+  "calm.in": [
+    "calm.in/0.wav"
+  ],
+  "calm.out": [
+    "calm.out/0.wav"
+  ],
+  "calm.settle": [
+    "calm.settle/0.wav",
+    "calm.settle/1.wav",
+    "calm.settle/2.wav"
+  ],
+  "calm.spread": [
+    "calm.spread/0.wav",
+    "calm.spread/1.wav",
+    "calm.spread/2.wav"
+  ],
+  "calm.feel": [
+    "calm.feel/0.wav",
+    "calm.feel/1.wav",
+    "calm.feel/2.wav"
+  ],
+  "calm.always": [
+    "calm.always/0.wav",
+    "calm.always/1.wav"
+  ],
+  "calm.shows": [
+    "calm.shows/0.wav",
+    "calm.shows/1.wav"
+  ],
+  "calm.follow": [
+    "calm.follow/0.wav",
+    "calm.follow/1.wav",
+    "calm.follow/2.wav"
+  ],
+  "calm.walk": [
+    "calm.walk/0.wav",
+    "calm.walk/1.wav",
+    "calm.walk/2.wav"
+  ],
+  "calm.day": [
+    "calm.day/0.wav",
+    "calm.day/1.wav",
+    "calm.day/2.wav",
+    "calm.day/3.wav"
+  ],
+  "_voice": {
+    "voice": "Rugved (recorded)",
+    "rate": "",
+    "pitch": ""
+  }
+}
